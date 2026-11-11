@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+coverage.xml
+junit-report.xml
+htmlcov/
+results/

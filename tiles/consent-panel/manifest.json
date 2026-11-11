@@ -1,0 +1,22 @@
+{
+  "name": "polaris-consent-panel",
+  "title": "Einwilligungsdialog",
+  "version": "1.0.0",
+  "element": "polaris-consent-panel",
+  "script": "consent-panel/polaris-consent-panel.js",
+  "requires": [
+    "shared/polaris-tiles.js"
+  ],
+  "engine": null,
+  "hostFunctions": {
+    "consent.getSession": "() => Promise<{token, expires}|null>",
+    "consent.saveDecision": "({action, groups}) => Promise",
+    "consent.reset": "optional, () => Promise (Demo-Knopf 'Zustimmung zuruecksetzen')"
+  },
+  "attributes": {
+    "title": "Kachel-Titel (title-en fuer Englisch)",
+    "badge": "Badge-Text (badge-en)",
+    "icon": "optionales Titel-Icon"
+  },
+  "note": "Rahmen um die Webkomponente <polaris-consent-dialog> der rights-engine (wird von {apiUrl}/assets/scripts/informed-consent-dialog/ nachgeladen). Der Provider-Token bleibt serverseitig."
+}

@@ -1,0 +1,32 @@
+{
+  "name": "polaris-activity-time-stats",
+  "title": "Zeitpunkte der Lernaktivität (Kennzahlen)",
+  "version": "1.0.0",
+  "element": "polaris-activity-time-stats",
+  "script": "activity-time-stats/polaris-activity-time-stats.js",
+  "requires": [
+    "shared/polaris-tiles.js"
+  ],
+  "engine": {
+    "name": "moodle_course_activity_over_time",
+    "source": "analytic_engines_moodle/moodle_course_engagement_overview",
+    "resultKey": "moodle_course_activity_over_time",
+    "resultFormat": "latest_result[<fenster>] = { monday..sunday: [24 Werte je Stunde] } (Wochentag x Stunde je Zeitfenster)"
+  },
+  "periods": [
+    "total",
+    "today",
+    "yesterday",
+    "last_7_days",
+    "last_30_days",
+    "current_semester",
+    "previous_semester"
+  ],
+  "periodNote": "Fenster today/yesterday/last_7_days/last_30_days/total liefert die Engine; Semester unter dem Schluessel sose<Jahr> bzw. wise<Jahr>_<Jahr+1> (siehe semester_key() in der Engine).",
+  "attributes": {
+    "title": "Kachel-Titel (title-en fuer Englisch)",
+    "badge": "Badge-Text (badge-en)",
+    "badge-type": "prototype (Standard) | release",
+    "data-basis": "Datengrundlage (data-basis-en)"
+  }
+}

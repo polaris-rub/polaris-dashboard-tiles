@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POLARIS-Kachel: Minimalbeispiel</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #f6f6f8; color: #1d2433; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 20px 60px; }
+  h1 { font-size: 1.4rem; margin: 0 0 6px; color: #612158; }
+  h2 { font-size: 1.05rem; margin: 32px 0 6px; }
+  p { line-height: 1.55; margin: 6px 0; }
+  .lead { color: #4b5566; }
+  .note { background: #fff8e6; border: 1px solid #f0d58a; border-radius: 6px; padding: 8px 12px; font-size: 0.85rem; }
+  #dashboard { background: #fff; border-radius: 10px; padding: 20px; margin-top: 18px; border: 1px solid #e3e3ea; }
+  pre { background: #1d2433; color: #e8ecf5; border-radius: 8px; padding: 14px 16px; overflow-x: auto; font-size: 0.8rem; line-height: 1.5; }
+  .lang a { color: #612158; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Minimalbeispiel: ein Dashboard mit einer POLARIS-Kachel</h1>
+  <p class="lead">Diese Seite ist ein komplettes, kleines "Dashboard" mit genau einer Kachel (Kohorten-Trend).
+     Sie läuft ohne Server: Öffne die Datei einfach im Browser. Darunter steht ihr eigener Quellcode.</p>
+  <p class="note">Demo-Modus: Die Daten werden im Browser erzeugt (siehe Abschnitt 3). In einem echten System liefert
+     die POLARIS-API sie. Sprache wechseln:
+     <span class="lang"><a href="?lang=de">Deutsch</a> · <a href="?lang=en">English</a></span></p>
+
+  <div id="dashboard"></div>
+
+  <h2>Quellcode dieser Seite</h2>
+
+  <h2>1. Die Kachel ins Markup setzen</h2>
+  <p>Ein einziges Tag. Titel, Badge und Datengrundlage sind Attribute (mit <code>-en</code> für Englisch).</p>
+  <pre id="code-markup"></pre>
+
+  <h2>2. Skripte laden und das System anbinden ("Host")</h2>
+  <p>Zwei Skripte: die gemeinsame Basis und die Kachel. Dann sagt die Seite der Basis nur, <em>wo</em> POLARIS erreichbar ist
+     und <em>wie</em> man an einen Zugriffs-Token kommt. Sonst weiß die Kachel nichts über dein System.</p>
+  <pre id="code-script"></pre>
+
+  <h2>3. Nur für dieses Beispiel: Demodaten</h2>
+  <p>Ersetzt den Abruf bei der POLARIS-API durch erzeugte Daten, damit das Beispiel ohne Server läuft.
+     In einem echten System entfällt dieser Teil komplett.</p>
+  <pre id="code-demo"></pre>
+</main>
+
+<script type="text/html" id="tile-markup">
+<polaris-cohort-trend
+    title="Teilnahme im Semesterverlauf"
+    title-en="Participation over the semester"
+    badge="Beispiel"
+    badge-en="Example"
+    data-basis="Demodaten"
+    data-basis-en="Demo data">
+</polaris-cohort-trend>
+</script>
+
+<script id="demo-data">
+// Nur Demo: Tagesdaten dreier Kohorten für die letzten 220 Tage (deckt dieses und das letzte Semester ab).
+// Format wie die Engine "moodle_demo_cohort_trend" es liefert: latest_result.daily = { "JJJJ-MM-TT": { kohorte: Zugriffe } }
+(function () {
+  var daily = {}, day = new Date();
+  day.setDate(day.getDate() - 220);
+  for (var i = 0; i < 220; i++) {
+    var key = day.toISOString().slice(0, 10), wave = Math.sin(i / 6);
+    daily[key] = {
+      aktiv: Math.round(60 + 18 * wave),
+      abfallend: Math.max(0, Math.round(55 - i / 4 + 6 * wave)),
+      inaktiv: Math.round(6 + 3 * wave)
+    };
+    day.setDate(day.getDate() + 1);
+  }
+  var realFetch = window.fetch;
+  window.fetch = function (url, options) {
+    if (String(url).indexOf('/api/v1/provider/result') !== -1) {
+      var body = {moodle_demo_cohort_trend: {latest_result: {daily: daily}, created_at: new Date().toISOString()}};
+      return Promise.resolve({ok: true, status: 200, json: function () { return Promise.resolve(body); }});
+    }
+    return realFetch.apply(this, arguments);
+  };
+})();
+</script>
+
+<script src="../../shared/polaris-tiles.js"></script>
+<script src="../../cohort-trend/polaris-cohort-trend.js"></script>
+
+<script id="host-config">
+// Das System anbinden: Wo ist POLARIS erreichbar, und wie kommt die Kachel an einen Token?
+PolarisTiles.configureHost({
+  apiUrl: 'https://polaris.example.de',
+  // In einem echten System holt dein Server hier den Visualisierungs-Token (nie fest im Code!):
+  getToken: function () { return Promise.resolve('DEIN-VISUALISIERUNGS-TOKEN'); },
+  language: new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'de'
+});
+document.getElementById('dashboard').insertAdjacentHTML('beforeend',
+  document.getElementById('tile-markup').textContent);
+</script>
+
+<script id="show-source">
+// Zeigt den echten Quellcode dieser Seite unten an (liest die Elemente oben, kein Duplikat).
+(function () {
+  function code(id, text) { document.getElementById(id).textContent = text.trim(); }
+  code('code-markup', document.getElementById('tile-markup').textContent);
+  code('code-script',
+    '<script src="../../shared/polaris-tiles.js"><\/script>\n' +
+    '<script src="../../cohort-trend/polaris-cohort-trend.js"><\/script>\n\n' +
+    '<script>\n' + document.getElementById('host-config').textContent.trim() + '\n<\/script>');
+  code('code-demo', document.getElementById('demo-data').textContent);
+})();
+</script>
+</body>
+</html>

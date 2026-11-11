@@ -1,0 +1,67 @@
+# Polaris dashboard tiles and analytic engines
+
+> **Prototype, not production software.** This is research and demonstration code. It comes **as is, without warranty and without support**.
+> Do not run it with real student data unless you have reviewed it yourself.
+> *Prototyp, nicht produktiv: Forschungs- und Demonstrationscode, ohne Gewährleistung und ohne Support. Nicht mit echten Studierendendaten einsetzen, ohne ihn selbst geprüft zu haben.*
+
+Dashboard tiles (JavaScript) and analytic engines (Python) for learning analytics with Moodle and
+Polaris (Rights Engine), developed in the KI:edu.nrw project at Ruhr-Universität Bochum as a prototype that other universities can look at, reuse and adapt.
+
+## Status
+
+- **Prototype.** The code was built to show what is possible with Polaris, not to run a service. It has not been hardened, load-tested or security-reviewed.
+- **No support after 15 December 2026.** The project at Ruhr-Universität Bochum ends then, and from that date the author no longer maintains or supports this repository;
+  so far nobody has taken over. It is published as an archive of the result, issues and pull requests will not be answered. You are welcome to fork it and continue on your own.
+  *Nach dem 15.12.2026 wird das Repository nicht mehr betreut oder unterstützt.*
+- **What was tried:** The tiles ran in a Moodle demo installation at Ruhr-Universität Bochum, and the engines' unit tests pass. The plain HTML example was run from a fresh clone.
+  The small Moodle plugin example was checked on Moodle 4.5; its finished page was not verified in a logged-in browser session.
+- **What was not tried:** Use in ILIAS or any other system than Moodle, and long-term operation of the engines.
+- **Test data:** The demo environments run on generated data. The Dynexite comparison (`dynexite_moodle_cohorts`) was developed and checked with **synthetic Dynexite data only**;
+  how a Dynexite course maps to a Moodle course with real data is **not settled**. The result is meant to illustrate what Polaris can show, not to prove an effect.
+- **xAPI profile:** The engines only count statements in the xAPI profile of RWTH Aachen University (verbs, activity types, roles). With other identifiers, adjust the constants at the top of each `main.py`,
+  otherwise nothing is counted.
+
+## Contents
+
+| Folder | What it is |
+| --- | --- |
+| [`tiles/`](tiles/) | Dashboard tiles for Moodle and other hosts. Each tile has a `manifest.json` that names the engine that delivers its data. See [`tiles/README.md`](tiles/README.md) (German). |
+| [`engines/`](engines/) | Analytic engines that read xAPI statements through the Polaris provider API and write results per course. Each engine has its own `README.md`, tests and `Dockerfile`. See [`engines/DEPLOYMENT.md`](engines/DEPLOYMENT.md). |
+
+## Try it (no server, no token)
+
+A tile with generated demo data that shows its own source code:
+
+```bash
+cd tiles
+python3 -m http.server 8765
+```
+
+Then open <http://localhost:8765/examples/minimal-dashboard/index.html> (add `?lang=en` for English). A small Moodle plugin with the same tile is in
+[`tiles/examples/moodle-minimal/`](tiles/examples/moodle-minimal/).
+
+## Engines
+
+| Folder | Engine name in Polaris | Purpose |
+| --- | --- | --- |
+| `moodle_course_activity_table` | `moodle_course_activity_table` | Activity table per course |
+| `moodle_course_engagement_overview` | `moodle_course_activity_over_time` | Activity by hour and weekday, heatmap |
+| `moodle_demo_cohort_trend` | `moodle_demo_cohort_trend` | Trend per persona; for demo environments only |
+| `moodle_student_engagement_risk` | `moodle_student_engagement_risk` | Activity level histogram |
+| `moodle_usage_time_distribution` | `moodle_usage_time_distribution` | Usage time distribution |
+| `dynexite_moodle_cohorts` | `dynexite_moodle_cohorts` | Moodle activity groups compared with Dynexite exam results (see Status) |
+
+The name of the analytics token in Polaris must equal the engine name. Run an engine's tests with `python -m unittest discover -s tests -p "test_*.py"` inside its folder.
+Token and URL are given as arguments (`python main.py <analytics_token> <api_url>`) or through the environment variables `ANALYTICS_TOKEN` and `POLARIS_URL`.
+
+## Not included
+
+- The **Rights Engine** and the **result table bundle** come from the Polaris vendor and are obtained from the vendor's own repository.
+- The Moodle plugin of the demo installation, the **heatmap** and **course activity overview** components, and any chatbot or experimental tile are not part of this repository.
+- No data, no credentials and no installation-specific configuration.
+
+## Licence
+
+GNU General Public License v3.0 or later, see [`LICENSE`](LICENSE).
+Each engine contains `vendor/engine_utils`, a library from RWTH Aachen University, included unchanged. The rights to it remain with RWTH Aachen University and its authors;
+source and commit are in its `VENDORED_INFO.txt`. If you reuse it, check its licence in the original repository.

@@ -1,0 +1,37 @@
+<!--
+  Kachel "Ergebnistabelle", Standardweg (wie in Moodle): Daten kommen aus Polaris, der Browser holt sie
+  von einem Proxy-Endpunkt des Quellsystems (der haelt das Visualisierungs-Token).
+  Schnelltest mit statischen Daten ohne Server siehe ../examples/static-table.html.
+
+  Platzhalter ersetzen:
+    RESULT_PROXY_URL  Endpunkt des eigenen Systems, der /api/v1/provider/result unveraendert
+                      durchreicht (Moodle-Referenz: result-proxy-moodle.php.example)
+    BUNDLE_URL        URL zu shared/dist/result-table/polaris-result-table.js
+
+  Voraussetzung: de.json/en.json liegen unter <Origin von BUNDLE_URL>/app/assets/i18n/
+  (Web-Root, nicht im Plugin-Ordner), sonst zeigt die Tabelle rohe Schluessel.
+-->
+<div style="padding:16px 20px;border:1px solid #ddd;border-radius:8px;box-sizing:border-box;font-family:sans-serif;">
+    <div style="font-size:1rem;color:#7b256a;margin-bottom:6px;">Kursaktivität</div>
+    <div id="polaris-result-table-status" style="font-size:0.75rem;color:#999;margin-bottom:6px;">Lädt…</div>
+    <polaris-result-table id="polaris-result-table-el" src="RESULT_PROXY_URL" language="de"></polaris-result-table>
+</div>
+<script type="module" src="BUNDLE_URL"></script>
+<script>
+(function() {
+    var statusEl = document.getElementById('polaris-result-table-status');
+    var el = document.getElementById('polaris-result-table-el');
+    if (!el || !statusEl) { return; }
+    el.addEventListener('polaris-result-table-loaded', function(ev) {
+        // detail = Anzahl der gefundenen Tabellen
+        if (ev.detail) {
+            statusEl.style.display = 'none';
+        } else {
+            statusEl.textContent = 'Keine Ergebnistabelle in den aktuellen Daten gefunden.';
+        }
+    });
+    el.addEventListener('polaris-result-table-error', function(ev) {
+        statusEl.textContent = 'Fehler beim Laden: ' + (ev.detail || 'unbekannt');
+    });
+})();
+</script>

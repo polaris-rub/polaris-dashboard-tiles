@@ -1,0 +1,19 @@
+# Nicht ins Image: Tests, Beispiel- und Testdaten, Entwicklungsdateien
+tests/
+vendor/engine_utils/tests/
+beispieldaten/
+git-hooks/
+scripts/
+data/
+results/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.zip
+.git/
+.gitignore
+.gitlab-ci.yml
+.dockerignore
+Dockerfile
+README.md
+paket.json

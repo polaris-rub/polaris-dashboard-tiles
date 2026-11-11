@@ -1,0 +1,4817 @@
+[
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T09:15:40+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0000",
+    "stored": "2025-10-27T09:15:40+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T09:15:01+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0001",
+    "stored": "2025-10-27T09:15:01+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T09:15:17+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0002",
+    "stored": "2025-10-27T09:15:17+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T09:15:14+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0003",
+    "stored": "2025-10-27T09:15:14+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T13:00:47+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0004",
+    "stored": "2025-10-27T13:00:47+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T13:00:43+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0005",
+    "stored": "2025-10-27T13:00:43+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T13:00:57+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0006",
+    "stored": "2025-10-27T13:00:57+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T13:00:05+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0007",
+    "stored": "2025-10-27T13:00:05+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T13:00:27+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0008",
+    "stored": "2025-10-27T13:00:27+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T20:30:01+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0009",
+    "stored": "2025-10-27T20:30:01+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T20:30:13+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0010",
+    "stored": "2025-10-27T20:30:13+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T23:10:32+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0011",
+    "stored": "2025-10-27T23:10:32+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T08:45:01+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0012",
+    "stored": "2025-10-28T08:45:01+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T08:45:12+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0013",
+    "stored": "2025-10-28T08:45:12+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T08:45:41+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0014",
+    "stored": "2025-10-28T08:45:41+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T14:20:34+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0015",
+    "stored": "2025-10-28T14:20:34+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T14:20:14+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0016",
+    "stored": "2025-10-28T14:20:14+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T14:20:37+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0017",
+    "stored": "2025-10-28T14:20:37+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T14:20:51+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0018",
+    "stored": "2025-10-28T14:20:51+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T14:20:48+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0019",
+    "stored": "2025-10-28T14:20:48+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T14:20:44+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0020",
+    "stored": "2025-10-28T14:20:44+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T19:00:21+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0021",
+    "stored": "2025-10-28T19:00:21+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T19:00:09+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0022",
+    "stored": "2025-10-28T19:00:09+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T19:00:48+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0023",
+    "stored": "2025-10-28T19:00:48+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-28T01:30:06+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0024",
+    "stored": "2025-10-28T01:30:06+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T10:00:24+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0025",
+    "stored": "2025-10-29T10:00:24+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T10:00:22+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0026",
+    "stored": "2025-10-29T10:00:22+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T10:00:38+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0027",
+    "stored": "2025-10-29T10:00:38+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T10:00:51+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0028",
+    "stored": "2025-10-29T10:00:51+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T10:00:46+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0029",
+    "stored": "2025-10-29T10:00:46+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T10:00:34+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0030",
+    "stored": "2025-10-29T10:00:34+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T10:00:59+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0031",
+    "stored": "2025-10-29T10:00:59+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T10:00:05+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0032",
+    "stored": "2025-10-29T10:00:05+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:18+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0033",
+    "stored": "2025-10-29T14:30:18+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:39+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0034",
+    "stored": "2025-10-29T14:30:39+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:36+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0035",
+    "stored": "2025-10-29T14:30:36+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:45+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0036",
+    "stored": "2025-10-29T14:30:45+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:02+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0037",
+    "stored": "2025-10-29T14:30:02+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:14+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0038",
+    "stored": "2025-10-29T14:30:14+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:05+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0039",
+    "stored": "2025-10-29T14:30:05+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:55+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0040",
+    "stored": "2025-10-29T14:30:55+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:24+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0041",
+    "stored": "2025-10-29T14:30:24+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:29+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0042",
+    "stored": "2025-10-29T14:30:29+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:53+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0043",
+    "stored": "2025-10-29T14:30:53+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T14:30:10+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0044",
+    "stored": "2025-10-29T14:30:10+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T15:10:22+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0045",
+    "stored": "2025-10-29T15:10:22+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T15:10:42+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0046",
+    "stored": "2025-10-29T15:10:42+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T15:10:44+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0047",
+    "stored": "2025-10-29T15:10:44+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T15:10:41+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0048",
+    "stored": "2025-10-29T15:10:41+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T15:10:38+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0049",
+    "stored": "2025-10-29T15:10:38+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T15:10:10+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0050",
+    "stored": "2025-10-29T15:10:10+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T15:10:46+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0051",
+    "stored": "2025-10-29T15:10:46+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T15:10:10+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0052",
+    "stored": "2025-10-29T15:10:10+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T15:10:24+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0053",
+    "stored": "2025-10-29T15:10:24+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T21:00:59+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0054",
+    "stored": "2025-10-29T21:00:59+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T21:00:44+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0055",
+    "stored": "2025-10-29T21:00:44+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T21:00:14+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0056",
+    "stored": "2025-10-29T21:00:14+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T21:00:20+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0057",
+    "stored": "2025-10-29T21:00:20+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T02:15:14+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0058",
+    "stored": "2025-10-29T02:15:14+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-29T02:15:51+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0059",
+    "stored": "2025-10-29T02:15:51+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T09:00:25+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0060",
+    "stored": "2025-10-30T09:00:25+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T09:00:04+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0061",
+    "stored": "2025-10-30T09:00:04+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T09:00:58+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0062",
+    "stored": "2025-10-30T09:00:58+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T09:00:56+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0063",
+    "stored": "2025-10-30T09:00:56+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T09:00:20+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0064",
+    "stored": "2025-10-30T09:00:20+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T13:45:41+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0065",
+    "stored": "2025-10-30T13:45:41+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T13:45:25+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0066",
+    "stored": "2025-10-30T13:45:25+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T13:45:29+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0067",
+    "stored": "2025-10-30T13:45:29+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T13:45:16+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0068",
+    "stored": "2025-10-30T13:45:16+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T13:45:15+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0069",
+    "stored": "2025-10-30T13:45:15+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T13:45:35+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0070",
+    "stored": "2025-10-30T13:45:35+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T18:30:16+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0071",
+    "stored": "2025-10-30T18:30:16+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T18:30:37+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0072",
+    "stored": "2025-10-30T18:30:37+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T18:30:57+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0073",
+    "stored": "2025-10-30T18:30:57+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T23:45:25+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0074",
+    "stored": "2025-10-30T23:45:25+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-30T23:45:14+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0075",
+    "stored": "2025-10-30T23:45:14+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T11:00:32+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0076",
+    "stored": "2025-10-31T11:00:32+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T11:00:05+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0077",
+    "stored": "2025-10-31T11:00:05+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T11:00:55+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0078",
+    "stored": "2025-10-31T11:00:55+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T11:00:09+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0079",
+    "stored": "2025-10-31T11:00:09+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T15:00:10+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0080",
+    "stored": "2025-10-31T15:00:10+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T15:00:27+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0081",
+    "stored": "2025-10-31T15:00:27+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T15:00:04+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0082",
+    "stored": "2025-10-31T15:00:04+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T15:00:24+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0083",
+    "stored": "2025-10-31T15:00:24+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T15:00:29+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0084",
+    "stored": "2025-10-31T15:00:29+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T17:30:16+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0085",
+    "stored": "2025-10-31T17:30:16+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T17:30:55+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0086",
+    "stored": "2025-10-31T17:30:55+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T17:30:43+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0087",
+    "stored": "2025-10-31T17:30:43+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-31T00:30:07+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0088",
+    "stored": "2025-10-31T00:30:07+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-01T12:00:56+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0089",
+    "stored": "2025-11-01T12:00:56+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-01T12:00:48+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0090",
+    "stored": "2025-11-01T12:00:48+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-01T16:00:49+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0091",
+    "stored": "2025-11-01T16:00:49+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-01T16:00:21+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0092",
+    "stored": "2025-11-01T16:00:21+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-01T03:00:18+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0093",
+    "stored": "2025-11-01T03:00:18+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-02T14:00:10+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10750"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10750"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10750"
+    },
+    "id": "stmt-0094",
+    "stored": "2025-11-02T14:00:10+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-02T14:00:00+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0095",
+    "stored": "2025-11-02T14:00:00+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-02T14:00:56+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0096",
+    "stored": "2025-11-02T14:00:56+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-02T19:00:16+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0097",
+    "stored": "2025-11-02T19:00:16+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-02T19:00:48+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0098",
+    "stored": "2025-11-02T19:00:48+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-02T19:00:32+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0099",
+    "stored": "2025-11-02T19:00:32+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-02T19:00:55+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0100",
+    "stored": "2025-11-02T19:00:55+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-02T22:30:19+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0101",
+    "stored": "2025-11-02T22:30:19+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-02T22:30:32+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-0102",
+    "stored": "2025-11-02T22:30:32+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-11-02T04:00:12+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-0103",
+    "stored": "2025-11-02T04:00:12+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T09:15:40+01:00",
+    "context": {
+      "platform": "ILIAS",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-other-platform",
+    "stored": "2025-10-27T09:15:40+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T09:15:01+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "teacher"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10801"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10801"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10801"
+    },
+    "id": "stmt-non-student",
+    "stored": "2025-10-27T09:15:01+01:00"
+  },
+  {
+    "actor": {
+      "objectType": "Agent",
+      "account": {
+        "homePage": "https://moodle.hs-beispiel.de",
+        "name": "anonymous"
+      }
+    },
+    "timestamp": "2025-10-27T09:15:17+01:00",
+    "context": {
+      "platform": "Moodle",
+      "extensions": {
+        "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course/extensions/roles": "student"
+      },
+      "contextActivities": {
+        "grouping": [
+          {
+            "objectType": "Activity",
+            "definition": {
+              "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+              "name": {
+                "de": "Kurs 10700"
+              }
+            },
+            "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+          }
+        ]
+      }
+    },
+    "verb": {
+      "id": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/answered"
+    },
+    "object": {
+      "objectType": "Activity",
+      "definition": {
+        "type": "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course",
+        "name": {
+          "de": "Kurs 10700"
+        }
+      },
+      "id": "https://moodle.hs-beispiel.de/course/view.php?id=10700"
+    },
+    "id": "stmt-answered",
+    "stored": "2025-10-27T09:15:17+01:00"
+  }
+]

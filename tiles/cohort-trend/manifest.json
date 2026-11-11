@@ -1,0 +1,23 @@
+{
+  "name": "polaris-cohort-trend",
+  "title": "Teilnahme im Semesterverlauf (Kohorten-Trend)",
+  "version": "1.0.0",
+  "element": "polaris-cohort-trend",
+  "script": "cohort-trend/polaris-cohort-trend.js",
+  "requires": ["shared/polaris-tiles.js"],
+  "engine": {
+    "name": "moodle_demo_cohort_trend",
+    "source": "analytic_engines_moodle/moodle_demo_cohort_trend",
+    "resultKey": "moodle_demo_cohort_trend",
+    "resultFormat": "latest_result.daily = { \"YYYY-MM-DD\": { \"<kohorte>\": <anzahl zugriffe> } }"
+  },
+  "periods": ["total", "last_7_days", "last_30_days", "current_semester", "previous_semester"],
+  "attributes": {
+    "title": "Kachel-Titel",
+    "badge": "optionales Badge (z.B. Prototyp)",
+    "data-basis": "Datengrundlage (z.B. Pseudonym)",
+    "engine": "Engine-Name im Ergebnis, falls abweichend",
+    "cohorts": "JSON [{key,color}] - Kohorten-Schluessel wie in der Engine + Linienfarbe"
+  },
+  "demoSpecific": "Die Engine moodle_demo_cohort_trend wertet synthetische Demo-Accounts aus (Personas aktiv/abfallend/inaktiv). Fuer echte Kurse braucht es eine eigene Engine, die dasselbe Ergebnisformat liefert - die Kachel selbst ist davon unabhaengig."
+}

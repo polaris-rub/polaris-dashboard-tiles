@@ -1,0 +1,37 @@
+{
+  "name": "polaris-result-table",
+  "title": "Ergebnistabelle",
+  "version": "1.0.0",
+  "element": "polaris-result-table",
+  "script": "shared/dist/result-table/polaris-result-table.js",
+  "scriptType": "module",
+  "requires": [],
+  "engine": null,
+  "origin": "Web-Component des Polaris-Herstellers (ab preview-13), von uns als Fork mit angepasster Schrift/Layout gebaut (rebuild-result-table-embed.sh). Nutzt NICHT shared/polaris-tiles.js.",
+  "dataSources": {
+    "src": "Standardweg (wie in Moodle): URL eines Endpunkts des Quellsystems, der /api/v1/provider/result unveraendert durchreicht",
+    "result": "Schnelltest ohne Server: Ergebnis direkt als Objekt zuweisen: element.result = {...} (erst nach customElements.whenDefined)"
+  },
+  "resultFormat": "Objekt mit headers[] und content[][] (Datenvertrag: Herstellerdoku result_table.md); wird auch in verschachtelten Antworten automatisch gefunden",
+  "attributes": {
+    "src": "URL des Proxy-Endpunkts (Standardweg)",
+    "result": "Payload als JSON-String (alternativ die gleichnamige Eigenschaft)",
+    "language": "de | en, Standard: Seitensprache, dann de"
+  },
+  "events": {
+    "polaris-result-table-loaded": "detail = Anzahl gerenderter Tabellen",
+    "polaris-result-table-error": "detail = Fehlermeldung"
+  },
+  "hostRequirements": {
+    "i18n": "de.json und en.json unter <Origin des Bundles>/app/assets/i18n/ (Web-Root)",
+    "proxy": "nur Standardweg: Endpunkt mit serverseitigem Visualisierungs-Token (Referenz: snippets/result-proxy-moodle.php.example)",
+    "rightsEngine": "nur Standardweg: Rights Engine ab preview-13"
+  },
+  "files": {
+    "snippets/kachel.html": "Kachel-Markup mit Statuszeile und Event-Handlern (Standardweg)",
+    "snippets/result-proxy-moodle.php.example": "Referenzkopie des produktiven Moodle-Proxys result.php",
+    "examples/static-table.html": "lauffaehiges Beispiel mit statischen Daten (Schnelltest)"
+  },
+  "note": "Titel/Zeitstempel der Tabelle stehen im Shadow DOM und lassen sich nicht umstylen - die eigene Kachel-Ueberschrift sitzt deshalb darueber.",
+  "referenceEngine": "Engine moodle_course_activity_table (Ordner der Engines im Repo): speichert pro Kurs eine Tabelle 'Zugriffe je Aktivitaetstyp'"
+}

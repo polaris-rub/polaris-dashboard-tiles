@@ -1,0 +1,28 @@
+{
+  "engine_name": "dynexite_moodle_cohorts",
+  "titel": {
+    "de": "Moodle-Aktivität und Klausurerfolg (Kohortenvergleich Moodle + Dynexite)",
+    "en": "Moodle activity and exam success (cohort comparison Moodle + Dynexite)"
+  },
+  "kurzbeschreibung": {
+    "de": "Verknüpft pro Studierendem die Moodle-Aktivität mit den Prüfungsergebnissen aus Dynexite, teilt die Studierenden eines Kurses nach ihrer Aktivität in drei gleich große Gruppen und liefert je Gruppe Klausurergebnis, Anteil bestanden und Anteil nicht angetreten, dazu anonyme Punkte für ein Streudiagramm.",
+    "en": "Links Moodle activity and Dynexite exam results per student, splits the students of a course into three equally sized groups by activity and returns, per group, the exam result, the share that passed and the share that did not take the exam, plus anonymous points for a scatter plot."
+  },
+  "quellsysteme": ["Moodle", "Dynexite"],
+  "verben": [
+    {"uri": "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed", "quelle": "Moodle",
+     "zweck": "Zählt die Aktivität je Person und Tag (nur Rolle student, nur Lern- und Aktivitätstypen)"},
+    {"uri": "https://xapi.elearn.rwth-aachen.de/definitions/assessment/verbs/started", "quelle": "Dynexite",
+     "zweck": "Antritt zu einer Prüfung (blueprint-attempt)"},
+    {"uri": "https://xapi.elearn.rwth-aachen.de/definitions/assessment/verbs/graded", "quelle": "Dynexite",
+     "zweck": "Punktzahl einer Prüfung (blueprint-attempt)"}
+  ],
+  "ergebnis_kontext": "course_<Moodle-Kurs-ID>",
+  "beispiel": {"erzeuger": "beispieldaten/erzeuge_beispieldaten.py", "kurs": "3"},
+  "hinweise": [
+    "Verknüpfung beider Quellen über das Polaris-Pseudonym des Actors (mbox). Beide Quellen müssen dieselbe Person unter demselben Pseudonym führen.",
+    "ANNAHME: Der Dynexite-Kurs trägt die URL des Moodle-Kurses in der Extension https://polaris.invalid/definitions/moodle-course (mit ?id=<Kurs-ID>). Echte Dynexite-Daten haben diese Extension nicht; ohne sie werden Dynexite-Statements ignoriert. Wie der Bezug dort entsteht, ist eine offene Frage.",
+    "Das Ergebnis course_<id> enthält keinen Personenbezug; der interne Zustand state_<id> ist pseudonym und gehört nicht in die Anzeige.",
+    "Gruppen unter fünf Personen werden nicht ausgewiesen."
+  ]
+}

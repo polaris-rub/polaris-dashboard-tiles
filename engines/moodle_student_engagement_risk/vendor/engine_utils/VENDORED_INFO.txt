@@ -1,0 +1,9 @@
+# Vendored from: git@git.rwth-aachen.de:rwthanalytics/dynexite-dashboard/engine-utils.git
+# Commit: 1f5bd4e62e87b29c88125ef9e1abcf4a955d138e
+# Commit Message: feat: Add retry with exponential backoff
+# Commit Author: Martin Breuer
+# Commit Date: 2026-04-14 11:44:47 +0200
+# Branch: master
+# Vendoring Date (UTC): Tue Aug 18 07:00:09 UTC 2026
+# Vendor Folder: vendor/engine_utils
+# Do not edit directly; update via vendor_utils.sh

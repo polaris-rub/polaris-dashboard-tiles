@@ -1,0 +1,20 @@
+{
+  "name": "polaris-layout-config",
+  "title": "Kacheln anpassen (Sichtbarkeit und Reihenfolge)",
+  "version": "1.0.0",
+  "element": "polaris-layout-config",
+  "script": "layout-config/polaris-layout-config.js",
+  "requires": [
+    "shared/polaris-tiles.js"
+  ],
+  "engine": null,
+  "hostFunctions": {
+    "layoutPrefs.load": "() => Promise<JSON-String|Objekt> (optional)",
+    "layoutPrefs.save": "(jsonString) => Promise (optional)"
+  },
+  "attributes": {
+    "containers": "JSON-Liste der sortierbaren Container: [{selector, prefKey, label, label-en, defaultOrder}]"
+  },
+  "storedFormat": "{ visibility: {<widgetKey>: bool}, gridorder: [<orderKey>] } - fruehere Formate (flaches {schluessel: bool}, Zwei-Ebenen order+gridorder) werden beim Laden umgerechnet (Attribut legacy)",
+  "note": "Kein Kachel im engeren Sinn, sondern die Dashboard-Funktion: baut die Liste automatisch aus allen [data-widget-key]-Elementen (Sichtbarkeit) und den .polaris-order-block-Kindern der angegebenen Container (Reihenfolge)."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "polaris-survey",
+  "title": "Kurze Umfrage",
+  "version": "1.0.0",
+  "element": "polaris-survey",
+  "script": "survey/polaris-survey.js",
+  "requires": [
+    "shared/polaris-tiles.js"
+  ],
+  "engine": null,
+  "hostFunctions": {
+    "survey.get": "() => Promise<Zahl> (0 = noch keine Antwort)",
+    "survey.save": "(antwort: Zahl) => Promise"
+  },
+  "attributes": {
+    "title": "Kachel-Titel (title-en fuer Englisch)",
+    "badge": "Badge-Text (badge-en)",
+    "icon": "optionales Titel-Icon (z. B. question)",
+    "question": "Frage",
+    "<div data-answer=\"1\">Text</div>": "Antwort-Optionen als Kind-Elemente"
+  },
+  "note": "Eine Stimme pro Nutzer; das Speichern uebernimmt das einbindende System (Moodle: User-Preferences-API)."
+}

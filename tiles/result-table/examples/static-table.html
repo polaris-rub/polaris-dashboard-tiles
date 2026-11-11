@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ergebnistabelle mit statischen Daten</title>
+<style>
+  body { font-family: sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; }
+  h1 { font-size: 1.3rem; }
+  .kachel { padding: 16px 20px; border: 1px solid #ddd; border-radius: 8px; margin: 1rem 0; }
+  .kachel h2 { font-size: 1rem; color: #7b256a; margin: 0 0 8px; }
+  .hinweis { font-size: 0.85rem; color: #555; }
+  pre { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 6px; overflow-x: auto; font-size: 0.8rem; }
+</style>
+</head>
+<body>
+<h1>Ergebnistabelle mit statischen Daten</h1>
+<p class="hinweis">
+  Schnelltest ohne Server aus <code>tiles/result-table/README.md</code>: die Tabelle bekommt ihre Daten
+  direkt als JavaScript-Objekt - kein Server, kein Token, keine Rights Engine.
+  Sprache umschalten: <a href="?lang=en">?lang=en</a> / <a href="?lang=de">?lang=de</a>.
+</p>
+
+<div class="kachel">
+  <h2 id="kachel-titel">Kursaktivität</h2>
+  <polaris-result-table id="tabelle"></polaris-result-table>
+</div>
+
+<!-- 1. Bundle laden. Pfad ggf. anpassen. WICHTIG: de.json/en.json muessen unter
+        <Origin des Bundles>/app/assets/i18n/ erreichbar sein (Web-Root, nicht Plugin-Ordner). -->
+<script type="module" src="../../../shared/dist/result-table/polaris-result-table.js"></script>
+
+<script>
+var lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'de';
+document.documentElement.lang = lang;
+document.getElementById('kachel-titel').textContent = lang === 'en' ? 'Course activity' : 'Kursaktivität';
+
+// 2. Daten im Format des Herstellers (docs/docs/result_table.md): "headers" + "content".
+var ergebnis = {
+  created_at: '2026-10-07T10:00:00',
+  title: {de: 'Zugriffe je Aktivität', en: 'Accesses per activity'},
+  description: {de: 'Statische Beispieldaten.', en: 'Static example data.'},
+  export: 'true',
+  sort_filter: 'true',
+  show_border: 'true',
+  headers: [
+    {de: 'Aktivität', en: 'Activity', content_type: 'text'},
+    {de: 'Zugriffe', en: 'Accesses', content_type: 'number'},
+    {de: 'Ø Bearbeitungszeit (min)', en: 'Avg. time (min)', content_type: 'number'},
+    {de: 'Letzter Zugriff', en: 'Last access', content_type: 'date'}
+  ],
+  content: [
+    [{de: 'Vorlesungsfolien Woche 1', en: 'Lecture slides week 1'}, {number: '482'},  {number: '6.75'},  {date: '2026-09-28'}],
+    [{de: 'Übungsblatt 1 (Abgabe)',   en: 'Exercise sheet 1 (submission)'}, {number: '1247'}, {number: '34.5'},  {date: '2026-10-02 09:12:00'}],
+    [{de: 'Forum: Fragen zur Vorlesung', en: 'Forum: questions on the lecture'}, {number: '96'}, {number: '12.25'}, {date: '2026-10-05'}],
+    [{de: 'Selbsttest Rekursion',     en: 'Self-test recursion'},  {number: '3158'}, {number: '18.125'}, {date: '2026-10-06T21:47:03'}]
+  ]
+};
+
+// 3. Erst zuweisen, wenn das Custom Element registriert ist - sonst wird die Eigenschaft
+//    beim spaeteren "Upgrade" des Elements ueberdeckt und die Tabelle bleibt leer.
+var el = document.getElementById('tabelle');
+el.setAttribute('language', lang);
+customElements.whenDefined('polaris-result-table').then(function() {
+  el.result = ergebnis;
+});
+el.addEventListener('polaris-result-table-error', function(ev) { console.error('Ergebnistabelle:', ev.detail); });
+</script>
+</body>
+</html>

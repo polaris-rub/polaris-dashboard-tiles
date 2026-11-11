@@ -1,0 +1,91 @@
+<?php
+// REFERENZKOPIE (Endung .example, damit sie nicht ausgefuehrt wird) der produktiv
+// laufenden local/polaris_rwth/result.php - siehe tiles/result-table/README.md.
+// Fuer eine andere Hochschule anzupassen:
+//   - polaris_api::get_polaris_token(...): Token-Austausch des Plugins. Alternative ohne
+//     dieses Plugin: tiles/examples/moodle-minimal/plugin/classes/external/get_token.php
+//     (POST /api/v1/provider/visualization-tokens/create mit dem Provider-Token).
+//   - moodleid ist hier fest auf 2 verdrahtet (Stub-Macke des Plugins, siehe Kommentar
+//     unten) - in eigenem Code durch die echte Nutzer-ID bzw. die eigene Rechtepruefung ersetzen.
+//   - Capability local/polaris_rwth:viewteachingdashboard: durch eigenes Recht ersetzen.
+// Vertrag des Endpunkts: GET ...?id=<Kurs>, Antwort = JSON von /api/v1/provider/result
+// (unveraendert durchgereicht), Visualisierungs-Token nie an den Browser geben.
+// This file is part of Moodle - http://moodle.org/
+//
+// Moodle is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+//
+// Moodle is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+//
+// You should have received a copy of the GNU General Public License
+// along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+
+/**
+ * Server-seitiger Proxy fuer die <polaris-result-table> Web-Component
+ * (siehe preview-13 docs/docs/result_table_embed.md): der Hersteller
+ * verlangt ausdruecklich, dass "src" auf einen Endpunkt des Quellsystems
+ * zeigt statt direkt auf Polaris - das Visualisierungs-Token bleibt
+ * serverseitig, gleiche Regel wie beim Consent-Dialog-Embed. Reicht die
+ * Polaris-Antwort unveraendert als JSON durch; die Komponente sucht sich
+ * ihre Tabellen selbst darin (extractResultTables()), unabhaengig davon,
+ * welche Engine sie liefert.
+ *
+ * @package   local_polaris_rwth
+ * @copyright 2026, IT Center, RWTH Aachen University
+ * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ */
+
+require_once('../../config.php');
+global $CFG, $USER;
+
+use local_polaris_rwth\polaris_api;
+
+$courseid = required_param('id', PARAM_INT);
+
+$context = context_course::instance($courseid);
+require_login($courseid);
+require_capability('local/polaris_rwth:viewteachingdashboard', $context);
+
+header('Content-Type: application/json; charset=utf-8');
+
+try {
+    $lmsid = $USER->profile['lmsid'] ?? '';
+    // moodleid absichtlich fest auf 2, nicht $USER->id: gleiche Macke wie im
+    // bestehenden Webservice external\visualisation_token::fetch() (Stub,
+    // "Replace with universal logic to verify i.e. Shib/SSo session"). Ohne
+    // diesen Gleichlauf bekommt der real eingeloggte Nutzer eine andere
+    // has_capability()-Pruefung als alle anderen Kacheln und damit ggf. eine
+    // leere Engine-Liste (Bug gefunden 24.08.2026: Tabelle blieb in
+    // einer Testumgebung leer, weil dort ein anderer Nutzer als ID 2 eingeloggt war).
+    $viztoken = polaris_api::get_polaris_token(2, $lmsid, $courseid);
+
+    if (empty($viztoken['token'])) {
+        throw new \Exception('Kein Visualisierungs-Token erhalten.');
+    }
+
+    $apiurl = get_config('local_polaris_rwth', 'api_url');
+
+    $client = new curl();
+    $client->setHeader(['Authorization: Basic ' . $viztoken['token']]);
+    $client->setopt(['RETURNTRANSFER' => 1]);
+    $response = $client->get($apiurl . '/api/v1/provider/result');
+
+    $info = $client->get_info();
+    $status = (int) ($info['http_code'] ?? 0);
+
+    if ($status !== 200) {
+        http_response_code(502);
+        echo json_encode(['error' => 'Polaris-Anfrage fehlgeschlagen (HTTP ' . $status . ')']);
+        die;
+    }
+
+    echo $response;
+} catch (\Throwable $e) {
+    http_response_code(500);
+    echo json_encode(['error' => $e->getMessage()]);
+}

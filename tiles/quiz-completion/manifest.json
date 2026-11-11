@@ -1,0 +1,23 @@
+{
+  "name": "polaris-quiz-completion",
+  "title": "Quiz-Abschlussquote",
+  "version": "1.0.0",
+  "element": "polaris-quiz-completion",
+  "script": "quiz-completion/polaris-quiz-completion.js",
+  "requires": [
+    "shared/polaris-tiles.js"
+  ],
+  "engine": {
+    "name": "moodle_course_activity_over_time",
+    "source": "analytic_engines_moodle/moodle_course_engagement_overview",
+    "resultKey": "moodle_course_activity_over_time",
+    "resultFormat": "latest_result.verb_counts.total = { started: <n>, submitted: <n>, ... }"
+  },
+  "periods": [],
+  "attributes": {
+    "title": "Kachel-Titel (title-en fuer Englisch)",
+    "badge": "Badge-Text (badge-en)",
+    "badge-type": "prototype (Standard) | release",
+    "data-basis": "Datengrundlage (data-basis-en)"
+  }
+}

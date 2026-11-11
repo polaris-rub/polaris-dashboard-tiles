@@ -1,0 +1,4 @@
+requests==2.28.1
+orjson==3.10.16
+pymongo>=4.0
+isodate

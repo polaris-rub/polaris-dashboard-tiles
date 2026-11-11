@@ -1,0 +1,24 @@
+{
+  "name": "polaris-cohort-compare",
+  "title": "Moodle-Aktivität und Klausurerfolg (Kohortenvergleich Moodle + Dynexite)",
+  "version": "1.0.0",
+  "element": "polaris-cohort-compare",
+  "script": "cohort-compare/polaris-cohort-compare.js",
+  "requires": ["shared/polaris-tiles.js"],
+  "engine": {
+    "name": "dynexite_moodle_cohorts",
+    "source": "analytic_engines_moodle/dynexite_moodle_cohorts",
+    "resultKey": "dynexite_moodle_cohorts",
+    "resultFormat": "latest_result = { status: 'ok'|'no_exam_data'|'too_few_students'|'cohorts_too_small', cohorts: [{key, n, activity_min, activity_max, attended, final_mean_pct, passed_pct, no_show_pct, midterm_mean_pct}] (niedrig, mittel, hoch), points: [{m, k, z, c}], thresholds: {t1, t2}, activity_basis: 'before_exam'|'total', activity_cutoff, midterm_final_r, n_both }"
+  },
+  "periods": [],
+  "attributes": {
+    "title": "Kachel-Titel",
+    "badge": "optionales Badge (z.B. Prototyp)",
+    "data-basis": "Datengrundlage (z.B. Pseudonym)",
+    "engine": "Engine-Name im Ergebnis, falls abweichend",
+    "hints-url": "optional: URL eines PDFs mit didaktischen Hinweisen, erscheint als Symbol in der Kachel",
+    "hints-url-en": "optional: englische Fassung des PDFs, wird bei Sprache Englisch verwendet"
+  },
+  "demoSpecific": "Der Kurs-Bezug zwischen Dynexite und Moodle kommt in den Testdaten über die Extension https://polaris.invalid/definitions/moodle-course am Dynexite-Kurs. Echte Dynexite-Daten haben sie nicht (offene Frage). Das PDF der didaktischen Hinweisen gehört zu den synthetischen Testdaten."
+}

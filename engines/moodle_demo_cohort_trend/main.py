@@ -1,0 +1,280 @@
+#!/usr/bin/env python
+"""
+Echte (nicht fiktive) Kohorten-Trend-Engine.
+
+Verarbeitet 'accessed'-Statements der Demo-Accounts und buendelt sie taeglich
+nach Persona-Gruppe (aktiv/abfallend/inaktiv - dieselbe Zuordnung wie in
+generate_daily_activity.py, damit die Kurve zur Kampagne passt). Ersetzt die
+bisher komplett statische, mit erfundenen Zahlen gebaute "Kohortenvergleich"-
+Kachel durch einen echten, taeglich wachsenden Verlauf.
+
+Nur Demo-Accounts werden gezaehlt (erkannt an der E-Mail demoNNNs@<domain>),
+keine echten Studierenden - die Kachel bleibt also weiterhin klar als
+Demo-Auswertung gekennzeichnet, nur eben mit echten statt erfundenen Werten.
+"""
+from datetime import datetime, timezone
+import json
+import os
+import re
+import sys
+import time
+import argparse
+from collections import defaultdict
+from vendor.engine_utils.checkpoint_service import WriteBehindResultsCache
+from vendor.engine_utils.iterative_statement_streaming import stream_statements
+from vendor.engine_utils.utils import save_results
+from vendor.engine_utils.result_fetcher_service import ResultFetcher
+# ======================================================================
+# Engine Configuration
+# ======================================================================
+ENGINE_NAME = "moodle_demo_cohort_trend"
+
+PROCESSED_OBJECT_KEY = "course"
+PROCESSED_OBJECTS_KEYS = [PROCESSED_OBJECT_KEY]
+CHECKPOINT_THRESHOLD = 10000
+# ======================================================================
+# Filters and Type Definitions (identisch zu den anderen Engines)
+# ======================================================================
+VERB_ACCESSED_URI = "https://xapi.elearn.rwth-aachen.de/definitions/lms/verbs/accessed"
+COURSE_TYPE_URI = "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/course"
+ENGAGEMENT_TYPES = [
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/book",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/resource",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/url",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/page",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/folder",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/quiz",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/assign",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/forum",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/lesson",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/h5pactivity",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/scorm",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/workshop",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/glossary",
+    "https://xapi.elearn.rwth-aachen.de/definitions/lms/activities/wiki",
+]
+# ======================================================================
+# Demo-Account-Erkennung und Persona-Zuordnung
+# (identisch zur Logik in demo_account_provisioning/generate_daily_activity.py -
+#  bei Aenderung dort auch hier nachziehen)
+# ======================================================================
+DEMO_ACCOUNT_EMAIL_RE = re.compile(r"^demo(\d+)s@", re.IGNORECASE)
+PERSONAS = ("aktiv", "abfallend", "inaktiv")
+
+
+def extract_demo_account_number(stmt: dict) -> int | None:
+    """Gibt die Kontonummer zurueck, wenn der Akteur ein Demo-Account ist, sonst None."""
+    account_name = stmt.get("actor", {}).get("account", {}).get("name", "")
+    match = DEMO_ACCOUNT_EMAIL_RE.match(account_name)
+    return int(match.group(1)) if match else None
+
+
+def persona_for(number: int, account_start: int = 500) -> str:
+    offset = number - account_start
+    if offset < 60:
+        return "aktiv"
+    if offset < 85:
+        return "abfallend"
+    return "inaktiv"
+
+
+def extract_course_id(stmt: dict) -> str | None:
+    grouping = stmt.get("context", {}).get("contextActivities", {}).get("grouping", [])
+    for g in grouping:
+        if g.get("definition", {}).get("type") == COURSE_TYPE_URI:
+            if "id=" in g.get("id", ""):
+                return g["id"].split("id=")[-1]
+    return None
+
+
+def is_engagement_event(stmt: dict) -> bool:
+    verb = stmt.get("verb", {}).get("id", "")
+    obj_type = stmt.get("object", {}).get("definition", {}).get("type", "")
+    return verb == VERB_ACCESSED_URI and obj_type in ENGAGEMENT_TYPES
+
+
+def empty_course_data() -> dict:
+    return {
+        # Taegliche Zugriffszahlen je Persona-Gruppe: {"2026-07-29": {"aktiv": 190, ...}, ...}
+        "daily": {},
+        "last_updated": "",
+    }
+
+
+def ensure_course_data_shape(course_data: dict) -> dict:
+    for key, default in empty_course_data().items():
+        course_data.setdefault(key, default)
+    return course_data
+# ======================================================================
+# Utility: Reset function (with confirmation)
+# ======================================================================
+def reset_server_data(api_url: str, analytics_token: str):
+    print("\n!!! SERVER RESET MODE ENABLED !!!")
+    print(f"Engine: {ENGINE_NAME}")
+    print("This will clear ALL course results and the central checkpoint.\n")
+    confirm = input("Really reset ALL courses for this engine? [y/N]: ").strip().lower()
+    if confirm not in ("y", "yes"):
+        print("[ABORT] Server reset cancelled.")
+        return
+    try:
+        fetcher = ResultFetcher(api_url, analytics_token, ENGINE_NAME)
+        checkpoint = fetcher.get("central_checkpoint", {}) or {}
+        course_entries = checkpoint.get("course", {}) or {}
+        course_ids = list(course_entries.keys())
+        print(f"[INFO] Found {len(course_ids)} course entries in central checkpoint.")
+        for cid in course_ids:
+            context_id = f"course_{cid}"
+            save_results(api_url, analytics_token, {"result": {}, "context_id": context_id})
+            print(f"[OK] Cleared course context: {context_id}")
+        save_results(api_url, analytics_token, {"result": {}, "context_id": "central_checkpoint"})
+        print("[OK] Cleared context: central_checkpoint")
+        print("\n[SUCCESS] Server reset completed.\n")
+    except Exception as e:
+        print(f"[ERROR] Server reset failed: {e}")
+# ======================================================================
+# Local file streaming (alternative to API)
+# ======================================================================
+def stream_local_file(file_path: str, process_statement_fn,
+                      checkpoint_threshold: int = CHECKPOINT_THRESHOLD):
+    if not os.path.isfile(file_path):
+        raise FileNotFoundError(f"Local statement file not found: {file_path}")
+    output_dir = os.path.dirname(os.path.abspath(file_path))
+    print(f"{time.strftime('%Y-%m-%d %H:%M:%S')} Reading statements from: {file_path}")
+    with open(file_path, "r", encoding="utf-8") as fh:
+        raw = json.load(fh)
+    statements = raw if isinstance(raw, list) else raw.get("statements", [])
+    print(f"{time.strftime('%Y-%m-%d %H:%M:%S')} Loaded {len(statements)} statements from file.")
+
+    def store_fun(context_id: str, result: dict):
+        out_path = os.path.join(output_dir, f"result_{context_id}.json")
+        with open(out_path, "w", encoding="utf-8") as fh:
+            json.dump(result, fh, ensure_ascii=False, indent=2)
+        print(f"{time.strftime('%Y-%m-%d %H:%M:%S')} Written: {out_path}")
+
+    def flush_checkpoint_local(processed_statement_count, processed_objects):
+        store_fun("central_checkpoint", {
+            "last_object_id": None,
+            "processed_statement_count": processed_statement_count,
+            **processed_objects,
+        })
+
+    results_cache = WriteBehindResultsCache(500, loader=lambda cid: None, storer=store_fun)
+    processed_objects = defaultdict(dict)
+    processed_statement_count = 0
+    current_chunk = 0
+    start = time.time()
+    for stmt in statements:
+        affected = process_statement_fn(results_cache, stmt)
+        if affected is not None:
+            for obj_type, obj_ids in affected.items():
+                for oid in obj_ids or []:
+                    processed_objects[obj_type][oid] = {}
+        processed_statement_count += 1
+        current_chunk += 1
+        if current_chunk >= checkpoint_threshold:
+            results_cache.flush_dirty_entries()
+            flush_checkpoint_local(processed_statement_count, dict(processed_objects))
+            current_chunk = 0
+    results_cache.flush_dirty_entries()
+    flush_checkpoint_local(processed_statement_count, dict(processed_objects))
+    print(f"{time.strftime('%Y-%m-%d %H:%M:%S')} Processed {processed_statement_count} statements "
+          f"in {time.time() - start:.2f}s")
+# ======================================================================
+# Engine logic
+# ======================================================================
+def process_statement(results_cache: WriteBehindResultsCache, stmt: dict):
+    """Zaehlt 'accessed'-Events von Demo-Accounts, taeglich gebuendelt je Persona."""
+    account_number = extract_demo_account_number(stmt)
+    if account_number is None:
+        return
+    if not is_engagement_event(stmt):
+        return
+    course_id = extract_course_id(stmt)
+    if not course_id:
+        return
+    timestamp = datetime.fromisoformat(stmt["timestamp"].replace("Z", "+00:00")).astimezone(timezone.utc)
+    day_key = timestamp.date().isoformat()
+    persona = persona_for(account_number)
+
+    course_key = f"course_{course_id}"
+    course_data = results_cache.get(course_key)
+    course_data = ensure_course_data_shape(course_data) if course_data else empty_course_data()
+
+    day_bucket = course_data["daily"].setdefault(day_key, {p: 0 for p in PERSONAS})
+    day_bucket[persona] = day_bucket.get(persona, 0) + 1
+    course_data["last_updated"] = datetime.now(timezone.utc).isoformat()
+
+    results_cache.put(course_key, course_data)
+    return {PROCESSED_OBJECT_KEY: [course_id]}
+# ======================================================================
+# Main entry point
+# ======================================================================
+def main(analytics_token: str, api_url: str,
+         fresh_start: bool = False,
+         reset_server: bool = False,
+         local_file: str | None = None):
+    if reset_server:
+        reset_server_data(api_url, analytics_token)
+        return
+    start = time.time()
+
+    def wrapped_process(results_cache, stmt):
+        return process_statement(results_cache, stmt)
+
+    if local_file:
+        print(f"  Source: local file ({local_file})")
+        stream_local_file(file_path=local_file, process_statement_fn=wrapped_process,
+                          checkpoint_threshold=CHECKPOINT_THRESHOLD)
+    else:
+        print("  Source: API")
+        stream_statements(
+            analytics_token,
+            api_url,
+            fresh_start,
+            PROCESSED_OBJECTS_KEYS,
+            engine_name=ENGINE_NAME,
+            process_statement=wrapped_process,
+            checkpoint_threshold=CHECKPOINT_THRESHOLD,
+            checkpoint_context_id="central_checkpoint"
+        )
+    elapsed = time.time() - start
+    print(f"\n{time.strftime('%Y-%m-%d %H:%M:%S')} Elapsed time: {elapsed:.2f}s")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Moodle Demo Cohort Trend Engine")
+    parser.add_argument("analytics_token", nargs="?", default=os.environ.get("ANALYTICS_TOKEN"),
+                        help="Analytics token for the API (default: env ANALYTICS_TOKEN)")
+    parser.add_argument("api_url", nargs="?", default=os.environ.get("POLARIS_URL"),
+                        help="Base API URL (default: env POLARIS_URL)")
+    parser.add_argument("--fresh-start", action="store_true",
+                        help="Start processing from scratch (only relevant in API mode)")
+    parser.add_argument("--reset-server", action="store_true",
+                        help="Clear server-side results and checkpoints")
+    parser.add_argument("--local-file", metavar="PATH",
+                        help="Path to a local JSON file with xAPI statements "
+                             "(array or {\"statements\": [...]}). "
+                             "If set, the API is not queried for statements.")
+    parser.add_argument("--loop-seconds", type=int, metavar="N",
+                        help="Re-run continuously every N seconds instead of once "
+                             "(for live demos).")
+    args = parser.parse_args()
+    if not (args.analytics_token and args.api_url):
+        parser.error("analytics_token and api_url are required "
+                     "(as arguments or via the environment variables ANALYTICS_TOKEN and POLARIS_URL)")
+    if args.loop_seconds:
+        fresh_start = args.fresh_start
+        iteration = 0
+        try:
+            while True:
+                iteration += 1
+                print(f"\n=== Loop-Durchlauf {iteration} ({time.strftime('%Y-%m-%d %H:%M:%S')}) ===")
+                main(args.analytics_token, args.api_url, fresh_start=fresh_start,
+                     reset_server=args.reset_server, local_file=args.local_file)
+                fresh_start = False
+                time.sleep(args.loop_seconds)
+        except KeyboardInterrupt:
+            print("\n[ABORT] Loop durch Nutzer gestoppt.")
+    else:
+        main(args.analytics_token, args.api_url, fresh_start=args.fresh_start,
+             reset_server=args.reset_server, local_file=args.local_file)

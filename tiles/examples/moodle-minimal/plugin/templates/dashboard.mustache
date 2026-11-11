@@ -1,0 +1,53 @@
+{{!
+    @template local_polaris_example/dashboard
+
+    Ein Dashboard mit genau einer POLARIS-Kachel.
+
+    Context variables required for this template:
+    * courseid - Kurs-ID
+    * tilesbaseurl - URL des Ordners mit den Kachel-Dateien
+    * apiurl - Basis-URL der POLARIS-API
+    * language - "de" oder "en"
+
+    Example context (json):
+    {
+        "courseid": 2,
+        "tilesbaseurl": "https://moodle.example.edu/local/polaris_example/tiles",
+        "apiurl": "https://polaris.example.edu",
+        "language": "de"
+    }
+}}
+{{! 1. Die Kachel: ein einziges Tag. }}
+<polaris-cohort-trend
+    title="Teilnahme im Semesterverlauf"
+    title-en="Participation over the semester"
+    badge="Beispiel"
+    badge-en="Example"
+    data-basis="Pseudonym"
+    data-basis-en="Pseudonymised">
+</polaris-cohort-trend>
+
+{{! 2. Die Skripte: gemeinsame Basis und die Kachel. }}
+<script src="{{{tilesbaseurl}}}/shared/polaris-tiles.js"></script>
+<script src="{{{tilesbaseurl}}}/cohort-trend/polaris-cohort-trend.js"></script>
+
+{{! 3. Moodle an die Kachel anbinden ("Host"): wo liegt POLARIS, und wie kommt die Kachel an einen Token? }}
+<script>
+window.PolarisTiles.configureHost({
+    apiUrl: '{{{apiurl}}}',
+    language: '{{language}}',
+    // Ruft die Server-Funktion aus db/services.php ueber Moodles AJAX-Schnittstelle auf.
+    getToken: function() {
+        var url = M.cfg.wwwroot + '/lib/ajax/service.php?sesskey=' + encodeURIComponent(M.cfg.sesskey)
+            + '&info=local_polaris_example_get_token';
+        return fetch(url, {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify([{index: 0, methodname: 'local_polaris_example_get_token', args: {courseid: {{courseid}}}}])
+        }).then(function(r) { return r.json(); }).then(function(res) {
+            if (res[0].error) { throw new Error(res[0].exception.message); }
+            return res[0].data.token;
+        });
+    }
+});
+</script>
