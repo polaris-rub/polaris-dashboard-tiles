@@ -66,8 +66,8 @@ Token and URL are given as arguments (`python main.py <analytics_token> <api_url
 
 Christian Metzger, Ruhr-Universität Bochum, <christian.metzger@ruhr-uni-bochum.de>
 
-Christian Metzger is responsible only for the content of this repository, that is, for the part of the project contributed by Ruhr-Universität Bochum. This does not cover the POLARIS platform itself or the other parts of KI:edu.nrw; contacts for those are listed on the [project page](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/).
-*Christian Metzger ist nur für den Inhalt dieses Repositories verantwortlich, also für den Teil des Projekts, den die Ruhr-Universität Bochum beisteuert. Das betrifft nicht die Plattform POLARIS selbst und nicht die übrigen Teile von KI:edu.nrw.*
+The contact for the content of this repository is Christian Metzger, that is, for the part of the project contributed by Ruhr-Universität Bochum. For the POLARIS platform itself and the other parts of KI:edu.nrw, other people are in charge; their contacts are listed on the [project page](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/).
+*Ansprechperson für den Inhalt dieses Repositories ist Christian Metzger, also für den Teil des Projekts, den die Ruhr-Universität Bochum beisteuert. Für die Plattform POLARIS selbst und die übrigen Teile von KI:edu.nrw sind andere zuständig, die Ansprechpersonen stehen auf der Projektseite.*
 
 ## Licence
 
