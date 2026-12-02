@@ -62,6 +62,13 @@ Token and URL are given as arguments (`python main.py <analytics_token> <api_url
 - The Moodle plugin of the demo installation, the **heatmap** and **course activity overview** components, and any chatbot or experimental tile are not part of this repository.
 - No data, no credentials and no installation-specific configuration.
 
+## Contact
+
+Christian Metzger, Ruhr-Universität Bochum, <christian.metzger@ruhr-uni-bochum.de>
+
+Christian Metzger is responsible only for the content of this repository, that is, for the part of the project contributed by Ruhr-Universität Bochum. This does not cover the POLARIS platform itself or the other parts of KI:edu.nrw; contacts for those are listed on the [project page](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/).
+*Christian Metzger ist nur für den Inhalt dieses Repositories verantwortlich, also für den Teil des Projekts, den die Ruhr-Universität Bochum beisteuert. Das betrifft nicht die Plattform POLARIS selbst und nicht die übrigen Teile von KI:edu.nrw.*
+
 ## Licence
 
 GNU General Public License v3.0 or later, see [`LICENSE`](LICENSE).
