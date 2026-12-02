@@ -5,3 +5,5 @@ coverage.xml
 junit-report.xml
 htmlcov/
 results/
+.venv-cov/
+.coverage

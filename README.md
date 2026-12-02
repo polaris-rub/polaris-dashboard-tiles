@@ -5,14 +5,13 @@
 > *Prototyp, nicht produktiv: Forschungs- und Demonstrationscode, ohne Gewährleistung und ohne Support. Nicht mit echten Studierendendaten einsetzen, ohne ihn selbst geprüft zu haben.*
 
 Dashboard tiles (JavaScript) and analytic engines (Python) for learning analytics with Moodle and
-Polaris (Rights Engine), developed in the KI:edu.nrw project at Ruhr-Universität Bochum as a prototype that other universities can look at, reuse and adapt.
+Polaris (Rights Engine), developed in the [KI:edu.nrw](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/) project at Ruhr-Universität Bochum as a prototype that other universities can look at, reuse and adapt.
 
 ## Status
 
 - **Prototype.** The code was built to show what is possible with Polaris, not to run a service. It has not been hardened, load-tested or security-reviewed.
-- **No support after 15 December 2026.** The project at Ruhr-Universität Bochum ends then, and from that date the author no longer maintains or supports this repository;
-  so far nobody has taken over. It is published as an archive of the result, issues and pull requests will not be answered. You are welcome to fork it and continue on your own.
-  *Nach dem 15.12.2026 wird das Repository nicht mehr betreut oder unterstützt.*
+- **Further development welcome.** You are welcome to fork the repository and continue on your own (GPL v3 or later).
+  *Forken und Weiterentwickeln ist ausdrücklich erlaubt.*
 - **What was tried:** The tiles ran in a Moodle demo installation at Ruhr-Universität Bochum, and the engines' unit tests pass. The plain HTML example was run from a fresh clone.
   The small Moodle plugin example was checked on Moodle 4.5; its finished page was not verified in a logged-in browser session.
 - **What was not tried:** Use in ILIAS or any other system than Moodle, and long-term operation of the engines.

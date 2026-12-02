@@ -63,7 +63,7 @@
         head.appendChild(document.createTextNode(label));
         head.appendChild(T.createInfoIcon(label, tip));
         col.appendChild(head);
-        col.insertAdjacentHTML('beforeend', valueHtml + barHtml + '<span style="font-size:0.7rem;color:#999;">' + T.esc(sub) + '</span>');
+        col.insertAdjacentHTML('beforeend', valueHtml + barHtml + '<span style="font-size:0.7rem;color:#666;">' + T.esc(sub) + '</span>');
         return col;
     }
 

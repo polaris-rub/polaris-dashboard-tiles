@@ -46,7 +46,7 @@
             var S = function(k, p) { return T.t('activity-level-histogram', k, p); };
             var mode = MODES[this.getAttribute('categories')] || MODES[5];
             var reach = document.createElement('div');
-            reach.style.cssText = 'font-size:0.8rem;color:#777;margin-bottom:2px;';
+            reach.style.cssText = 'font-size:0.8rem;color:#666;margin-bottom:2px;';
             var headline = document.createElement('div');
             headline.style.cssText = 'font-size:0.85rem;color:#555;margin-bottom:10px;';
             body.appendChild(reach);
@@ -79,7 +79,7 @@
             labels.style.cssText = 'display:flex;gap:10px;font-size:0.7rem;color:#666;margin-top:4px;text-align:center;';
             labels.innerHTML = mode.labels.map(function(k) { return '<div style="flex:1;">' + T.esc(S(k)) + '</div>'; }).join('');
             var note = document.createElement('div');
-            note.style.cssText = 'font-size:0.75rem;color:#999;margin-top:8px;';
+            note.style.cssText = 'font-size:0.75rem;color:#666;margin-top:8px;';
             note.textContent = S('disclaimer');
             body.appendChild(chart);
             body.appendChild(labels);

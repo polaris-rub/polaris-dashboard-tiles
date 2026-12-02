@@ -29,10 +29,10 @@
                 + '<span data-r="count" style="font-size:1.75rem;font-weight:700;line-height:1.1;">–</span>'
                 + '<span style="font-size:0.8rem;color:#666;">' + T.esc(S('thisHour')) + '</span>'
                 + '<span data-r="dot" style="width:7px;height:7px;border-radius:50%;background:#a63391;margin-left:2px;"></span></div>'
-                + '<div data-r="total" style="font-size:0.75rem;color:#999;margin-bottom:10px;"></div>'
+                + '<div data-r="total" style="font-size:0.75rem;color:#666;margin-bottom:10px;"></div>'
                 + '<div data-r="bars" style="display:flex;align-items:flex-end;gap:2px;height:32px;"></div>'
-                + '<div data-r="labels" style="display:flex;gap:2px;font-size:0.7rem;color:#999;margin-top:2px;"></div>'
-                + '<div data-r="utc" style="font-size:0.7rem;color:#999;margin-top:4px;"></div>';
+                + '<div data-r="labels" style="display:flex;gap:2px;font-size:0.7rem;color:#666;margin-top:2px;"></div>'
+                + '<div data-r="utc" style="font-size:0.7rem;color:#666;margin-top:4px;"></div>';
             this._r = {};
             [].forEach.call(body.querySelectorAll('[data-r]'), function(el) { this._r[el.getAttribute('data-r')] = el; }.bind(this));
             // Stunden-Beschriftung als 24 Spalten wie die Balken selbst (sonst verschiebt sie sich gegenueber den Balken).

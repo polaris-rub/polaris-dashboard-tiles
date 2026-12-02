@@ -51,7 +51,7 @@
             var S = function(k, p) { return T.t('consent-panel', k, p); };
             var host = this._host, api = host && host.consent;
             var status = document.createElement('div');
-            status.style.cssText = 'font-size:0.75rem;color:#999;margin-bottom:6px;';
+            status.style.cssText = 'font-size:0.75rem;color:#666;margin-bottom:6px;';
             var scroll = document.createElement('div');
             scroll.style.cssText = 'max-height:420px;overflow-y:auto;overflow-x:hidden;';
             body.appendChild(status);
@@ -107,7 +107,7 @@
                 scroll.appendChild(scaler);
             }).catch(function(e) {
                 var hint = friendly(e.message);
-                status.style.color = hint ? '#607088' : '#999';
+                status.style.color = hint ? '#607088' : '#666';
                 status.textContent = hint || S('loadError', {msg: e.message});
                 window.console.error('Consent-Dialog-Session fehlgeschlagen', e);
             });

@@ -439,14 +439,14 @@
                 badges.style.cssText = 'display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;';
                 if (badgeText) {
                     var release = this.getAttribute('badge-type') === 'release';
-                    var bc = release ? {c: '#1a7f37', bg: '#e6f4ea'} : {c: '#e65d20', bg: '#fff2ec'};
-                    badges.innerHTML = '<span style="font-size:0.55rem;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;'
+                    var bc = release ? {c: '#166a2e', bg: '#e6f4ea'} : {c: '#b8430f', bg: '#fff2ec'};
+                    badges.innerHTML = '<span style="font-size:0.7rem;font-weight:700;letter-spacing:0.02em;text-transform:uppercase;'
                         + 'color:' + bc.c + ';background:' + bc.bg + ';border:1px solid ' + bc.c + ';border-radius:3px;padding:1px 5px;white-space:nowrap;"></span>';
                     badges.firstChild.textContent = badgeText;
                 }
                 if (basis) {
                     var b = document.createElement('span');
-                    b.style.cssText = 'font-size:0.75rem;color:#888;';
+                    b.style.cssText = 'font-size:0.75rem;color:#666;';
                     b.textContent = t('core', 'basis') + ' ';
                     var strong = document.createElement('span');
                     strong.style.cssText = 'color:' + MUTED + ';font-weight:600;';
@@ -461,7 +461,7 @@
             this.appendChild(this._bodyEl);
             if (this._cfg.showUpdated) {
                 this._updatedEl = document.createElement('div');
-                this._updatedEl.style.cssText = 'font-size:0.7rem;color:#999;margin-top:8px;';
+                this._updatedEl.style.cssText = 'font-size:0.7rem;color:#666;margin-top:8px;';
                 this.appendChild(this._updatedEl);
             }
         }
@@ -528,7 +528,7 @@
         }
         var chartTop = y - 6, total = chartTop + H + 12;
         var body = '<g font-family="Helvetica, Arial, sans-serif" transform="translate(0,' + chartTop + ')">' + chartSvg.innerHTML + '</g>';
-        var foot = svgText(pad, total - 4, 3, '#999', meta.footer || '');
+        var foot = svgText(pad, total - 4, 3, '#666', meta.footer || '');
         var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + total + '" width="' + W + '" height="' + total + '">'
             + '<rect width="' + W + '" height="' + total + '" fill="#ffffff"/>' + head + body + foot + '</svg>';
         return {svg: svg, width: W, height: total};

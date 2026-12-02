@@ -58,7 +58,7 @@
     function heading(text, margin) {
         var h = document.createElement('div');
         h.textContent = text;
-        h.style.cssText = 'font-size:0.7rem;text-transform:uppercase;color:#aaa;margin:' + margin + ';';
+        h.style.cssText = 'font-size:0.7rem;text-transform:uppercase;color:#666;margin:' + margin + ';';
         return h;
     }
     function arrowButton(symbol, title) {
@@ -98,7 +98,7 @@
             panel.style.cssText = 'display:none;margin-top:8px;padding:12px 16px;border:1px solid #ddd;border-radius:8px;max-width:420px;';
             var intro = document.createElement('div');
             intro.textContent = S('which');
-            intro.style.cssText = 'font-size:0.75rem;color:#888;margin-bottom:8px;';
+            intro.style.cssText = 'font-size:0.75rem;color:#666;margin-bottom:8px;';
             panel.appendChild(intro);
             this.appendChild(bar);
             this.appendChild(panel);
@@ -172,7 +172,7 @@
                 if (sub) {
                     var subEl = document.createElement('div');
                     subEl.textContent = sub;
-                    subEl.style.cssText = 'font-size:0.75rem;color:#888;margin:10px 0 2px;';
+                    subEl.style.cssText = 'font-size:0.75rem;color:#666;margin:10px 0 2px;';
                     panel.appendChild(subEl);
                 }
                 g.rowsContainer = document.createElement('div');
