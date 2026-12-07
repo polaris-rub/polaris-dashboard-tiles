@@ -7,6 +7,9 @@
 Dashboard tiles (JavaScript) and analytic engines (Python) for learning analytics with Moodle and
 Polaris (Rights Engine), developed in the [KI:edu.nrw](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/) project at Ruhr-Universität Bochum as a prototype that other universities can look at, reuse and adapt.
 
+**Getting started:** what the tiles and engines are, what you need and how to try them in 15 minutes: [`docs/getting-started.md`](docs/getting-started.md).
+*Einstieg auf Deutsch: [`docs/einstieg.md`](docs/einstieg.md).*
+
 **Picture tour:** screenshots of all tiles with short explanations, in German and English, as a PDF: [`docs/bildstrecke.pdf`](docs/bildstrecke.pdf).
 *Bildstrecke mit Screenshots aller Kacheln und kurzen Erklärungen, deutsch und englisch (PDF).*
 

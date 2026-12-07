@@ -63,15 +63,11 @@ eine Funktion, die ein Visualisierungs-Token liefert.
 Das war's: mehrere Kacheln auf einer Seite teilen sich automatisch **einen**
 API-Abruf.
 
-## Zwei RWTH-Komponenten bleiben im Bundle
+## Zwei RWTH-Komponenten (nicht in diesem Repo)
 
-Die Heatmap ("Zeitpunkte der Lernaktivität") und die "Kursaktivität-Übersicht" kommen als RWTH-Lit-Komponenten aus
-`shared/dashboard-components/` (Bundle `shared/dist/polaris.js`, Neubau mit `npm run build` in `shared/`). Die
-Heatmap wurde für die Semesterauswahl angepasst (`ActivityTimeOverviewComponent.js`, Funktion `semesterTimeFrames()`):
-"Letztes Jahr" ist durch "Dieses/Letztes Semester" ersetzt, Schlüssel und Namen kommen aus
-`window.PolarisTiles.semester` (Semester-Logik nur einmal). Fehlt `PolarisTiles`, bleibt es beim bisherigen
-"Letztes Jahr". Die Kursaktivität-Übersicht hat keine Zeitraum-Auswahl (feste Werte + Semesterverlauf-Diagramm).
-Wird die RWTH-Komponente aktualisiert, muss diese Anpassung erneut eingespielt werden.
+Die Heatmap ("Zeitpunkte der Lernaktivität") und die "Kursaktivität-Übersicht" sind Lit-Komponenten der RWTH Aachen und
+**nicht Teil dieses Repos**. In unserer Moodle-Demo werden sie als fertiges Bundle geladen; wer sie braucht, bezieht sie bei der RWTH Aachen.
+Sie verwenden dieselben Token-Namen (`--polaris-…`) wie die Kacheln hier. Alle Kacheln in diesem Repo laufen auch ohne sie.
 
 ## Kachel ohne Engine: Host-Funktion
 
@@ -127,7 +123,7 @@ Jedes Token hat eine `-overwrite`-Variante, über die eine Hochschule es ändert
 
 Kacheln benutzen nur `var(--polaris-…)`, keine festen Farben; die Karte ist die Klasse `.polaris-card` (Kopfzeile `.polaris-card-head`).
 `PolarisTiles.token('--polaris-…')` liefert den aufgelösten Wert für Zeichenflächen und den Bild-Export (kennen kein `var()`).
-Das RWTH-Bundle (`shared/dashboard-components/`) nutzt dieselben Token-Namen mit denselben `-overwrite`-Varianten.
+Die RWTH-Komponenten (siehe oben) nutzen dieselben Token-Namen mit denselben `-overwrite`-Varianten.
 Symbole sind Lucide (Konturen, `currentColor`).
 
 ## Was pro Hochschule angepasst werden kann
