@@ -39,12 +39,20 @@
 
 <script>
 // ===== HIER ANPASSEN =====
-var POLARIS_URL = 'https://polaris.example.de';   // 1. Adresse der POLARIS-API (ohne / am Ende)
-var TOKEN_URL   = '/mein/token-endpunkt';         // 2. Adresse auf EUREM Server, die ein Visualisierungs-Token liefert
-//                                                   Antwort: JSON {"token": "..."}; der Server tauscht dafür den geheimen
-//                                                   Provider-Token ein, der nie in den Browser darf.
+var POLARIS_URL = 'https://polaris.example.de'; // 1. Adresse der POLARIS-API (ohne / am Ende)
+var TOKEN_URL   = 'token.php';                   // 2. Adresse auf EUREM Server, die ein Visualisierungs-Token liefert
+//                                                   Antwort: JSON {"token": "..."}
+//   Warum nicht direkt POLARIS_URL? Das Token wird bei POLARIS erzeugt, aber mit dem geheimen Provider-Token,
+//   der nie in den Browser darf. Euer Server ruft deshalb selbst auf (nur für angemeldete, berechtigte Nutzer):
+//     POST {POLARIS_URL}/api/v1/provider/visualization-tokens/create
+//     Header  Authorization: Basic <Provider-Token>
+//     Body    {"engines_with_context": ["<engine>"], "engines": [], "context_id": "course_<kurs-id>"}
+//   und gibt nur das zurückgelieferte {"token": "..."} an den Browser weiter.
 var LANGUAGE    = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'de';   // 3. 'de' oder 'en'
 // =========================
+
+// Die Kurs-Nummer kommt aus der Adresse dieser Seite: index.html?courseid=2
+var COURSE_ID = new URLSearchParams(location.search).get('courseid') || '';
 
 function showStatus(text) {
   var el = document.getElementById('status');
@@ -57,7 +65,11 @@ PolarisTiles.configureHost({
   language: LANGUAGE,
   // Holt das Token von EUREM Server (mit Anmeldung/Cookie). Nie ein festes Token in den Code schreiben.
   getToken: function () {
-    return fetch(TOKEN_URL, { credentials: 'same-origin' })
+    if (!COURSE_ID) {
+      showStatus('Kurs-Nummer fehlt: Seite mit ?courseid=2 aufrufen.');
+      return Promise.reject(new Error('courseid fehlt'));
+    }
+    return fetch(TOKEN_URL + '?courseid=' + encodeURIComponent(COURSE_ID), { credentials: 'same-origin' })
       .then(function (r) {
         if (!r.ok) { throw new Error('Token-Endpunkt antwortet mit Status ' + r.status); }
         return r.json();

@@ -48,6 +48,13 @@ python3 -m http.server 8765
 Then open <http://localhost:8765/examples/minimal-dashboard/index.html> (add `?lang=en` for English). A small Moodle plugin with the same tile is in
 [`tiles/examples/moodle-minimal/`](tiles/examples/moodle-minimal/).
 
+The same page wired to a real Polaris instance is in
+[`tiles/examples/minimal-dashboard-live/`](tiles/examples/minimal-dashboard-live/index.html): set `POLARIS_URL`, `TOKEN_URL` and `LANGUAGE` at the top of the script.
+It needs a token endpoint on your server and an engine that has produced results.
+That endpoint calls `POST {POLARIS_URL}/api/v1/provider/visualization-tokens/create` with your secret provider token (`Authorization: Basic …`) and passes only the returned token on to the browser.
+The page does not ask Polaris for the token directly, because the provider token must never reach the browser.
+Step-by-step guide with an example `token.php`: [`tiles/examples/minimal-dashboard-live/README.en.md`](tiles/examples/minimal-dashboard-live/README.en.md) (German: `README.md` in the same folder).
+
 ## Engines
 
 | Folder | Engine name in Polaris | Purpose |

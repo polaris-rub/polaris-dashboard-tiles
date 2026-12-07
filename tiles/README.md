@@ -26,6 +26,12 @@ Beispiel mit statischen Daten), die RWTH-eigenen Lit-Komponenten und der Moodle-
 `examples/minimal-dashboard/index.html`: ein kleines Dashboard mit einer Kachel, läuft ohne Server (Demodaten)
 und zeigt darunter seinen eigenen Quellcode. Der schnellste Einstieg für jemanden, der die Kacheln zum ersten Mal sieht.
 
+`examples/minimal-dashboard-live/index.html`: dieselbe Seite, aber gegen eine **echte Polaris-Instanz**.
+Drei Werte oben im Script anpassen (`POLARIS_URL`, `TOKEN_URL`, `LANGUAGE`). Das Token holt die Seite von einem Endpunkt auf Ihrem Server, der `{"token": "…"}` liefert.
+Dieser Endpunkt ruft selbst `POST {POLARIS_URL}/api/v1/provider/visualization-tokens/create` auf, mit dem geheimen Provider-Token (`Authorization: Basic …`).
+Der Provider-Token darf nie in den Browser, darum fragt die Seite nicht direkt bei Polaris nach dem Token.
+Die Polaris-Instanz muss Aufrufe von Ihrer Seitenadresse erlauben (CORS).
+Schritt-für-Schritt-Anleitung mit Beispielskript `token.php`: `examples/minimal-dashboard-live/README.md` (auch auf Englisch).
 
 `examples/moodle-minimal/`: dasselbe als kleines **Moodle-Plugin** (Token-Austausch auf dem Server, Rechteprüfung,
 Seite, Template). Zeigt die Moodle-Seite der Architektur.
