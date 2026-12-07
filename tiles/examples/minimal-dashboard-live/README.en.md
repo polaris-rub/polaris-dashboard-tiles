@@ -24,7 +24,7 @@ That is why the page does not ask Polaris for the token itself, but asks `token.
 ## What you need
 
 1. The **address of the Polaris API** (no trailing `/`). In Moodle it is the plugin setting `api_url`.
-2. The **provider token** (in Moodle: `auth_provider_token`). Never put it in a file in the repository.
+2. The **provider token**. It is the same token that is stored in the Moodle xAPI plugin (plugin setting `auth_provider_token`). Never put it in a file in the repository.
 3. A **course number** for which the engine `moodle_demo_cohort_trend` has results. In Moodle it is in the address: `…/course/view.php?id=3`.
 4. **Python 3** for `token.py` (standard library only) or **PHP** for `token.php`. You need one of the two.
 
