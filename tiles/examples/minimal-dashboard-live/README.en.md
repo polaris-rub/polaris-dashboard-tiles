@@ -11,12 +11,7 @@ If you only want to show the tiles, use the example without a server. It needs n
 
 ## How it works
 
-```
-Browser (index.html) ──1. "token for course 3?"──► token.py / token.php (your server)
-                                                      │ 2. asks Polaris with the secret provider token
-Browser ◄──3. {"token": "…"} (short-lived, one course)
-Browser ──4. fetches the numbers from Polaris with that token──► Polaris
-```
+![Flow: the browser asks your own server for a token, the server asks Polaris with the secret provider token, the browser fetches the numbers with the short-lived token](token-flow.en.svg)
 
 The **provider token** is the secret. It lives only on the server and never reaches the browser.
 That is why the page does not ask Polaris for the token itself, but asks `token.py` (or `token.php`, same job).

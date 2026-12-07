@@ -11,12 +11,7 @@ Wenn du die Kacheln nur zeigen willst, nimm das Beispiel ohne Server. Es braucht
 
 ## So funktioniert es
 
-```
-Browser (index.html) ──1. "Token für Kurs 3?"──► token.py / token.php (dein Server)
-                                                    │ 2. fragt Polaris mit dem geheimen Provider-Token
-Browser ◄──3. {"token": "…"} (kurzlebig, nur ein Kurs)
-Browser ──4. holt die Zahlen von Polaris mit diesem Token──► Polaris
-```
+![Ablauf: Browser fragt den eigenen Server nach einem Token, der Server fragt Polaris mit dem geheimen Provider-Token, der Browser holt die Zahlen mit dem kurzlebigen Token](token-ablauf.svg)
 
 Der **Provider-Token** ist das Geheimnis. Er liegt nur auf dem Server und kommt nie in den Browser.
 Darum fragt die Seite nicht selbst bei Polaris nach dem Token, sondern bei `token.py` (oder `token.php`, gleiche Aufgabe).
