@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POLARIS-Kachel: Beispiel mit echter API</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #f6f6f8; color: #1d2433; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 20px 60px; }
+  h1 { font-size: 1.4rem; margin: 0 0 6px; color: #612158; }
+  p { line-height: 1.55; margin: 6px 0; }
+  #dashboard { background: #fff; border-radius: 10px; padding: 20px; margin-top: 18px; border: 1px solid #e3e3ea; }
+  #status { display: none; background: #fdecea; border: 1px solid #f1aeb5; border-radius: 6px; padding: 8px 12px; font-size: 0.9rem; margin-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Eine POLARIS-Kachel mit echter API</h1>
+  <p>Wie <code>../minimal-dashboard/index.html</code>, aber <strong>ohne Demodaten</strong>: Die Kachel fragt POLARIS direkt ab.
+     Trage unten im Script die drei Werte ein (Abschnitt "HIER ANPASSEN").</p>
+
+  <div id="dashboard">
+    <!-- Die Kachel: ein eigener HTML-Tag. Titel, Badge und Datengrundlage sind Attribute (mit -en für Englisch). -->
+    <polaris-cohort-trend
+        title="Teilnahme im Semesterverlauf"
+        title-en="Participation over the semester"
+        data-basis="Pseudonym"
+        data-basis-en="Pseudonym">
+    </polaris-cohort-trend>
+  </div>
+
+  <!-- Erscheint nur, wenn das Token nicht geholt werden kann. -->
+  <p id="status" role="alert"></p>
+</main>
+
+<!-- Zwei Skripte: die gemeinsame Basis und die Kachel. Die Pfade gehen vom Ordner "tiles" aus. -->
+<script src="../../shared/polaris-tiles.js"></script>
+<script src="../../cohort-trend/polaris-cohort-trend.js"></script>
+
+<script>
+// ===== HIER ANPASSEN =====
+var POLARIS_URL = 'https://polaris.example.de';   // 1. Adresse der POLARIS-API (ohne / am Ende)
+var TOKEN_URL   = '/mein/token-endpunkt';         // 2. Adresse auf EUREM Server, die ein Visualisierungs-Token liefert
+//                                                   Antwort: JSON {"token": "..."}; der Server tauscht dafür den geheimen
+//                                                   Provider-Token ein, der nie in den Browser darf.
+var LANGUAGE    = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'de';   // 3. 'de' oder 'en'
+// =========================
+
+function showStatus(text) {
+  var el = document.getElementById('status');
+  el.textContent = text;
+  el.style.display = 'block';
+}
+
+PolarisTiles.configureHost({
+  apiUrl: POLARIS_URL,
+  language: LANGUAGE,
+  // Holt das Token von EUREM Server (mit Anmeldung/Cookie). Nie ein festes Token in den Code schreiben.
+  getToken: function () {
+    return fetch(TOKEN_URL, { credentials: 'same-origin' })
+      .then(function (r) {
+        if (!r.ok) { throw new Error('Token-Endpunkt antwortet mit Status ' + r.status); }
+        return r.json();
+      })
+      .then(function (d) {
+        if (!d || !d.token) { throw new Error('Die Antwort des Token-Endpunkts enthält kein "token".'); }
+        return d.token;
+      })
+      .catch(function (e) {
+        showStatus('Kein Token: ' + e.message + ' (Adresse: ' + TOKEN_URL + ')');
+        throw e;
+      });
+  }
+});
+</script>
+</body>
+</html>
