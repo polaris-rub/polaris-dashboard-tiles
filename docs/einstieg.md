@@ -3,7 +3,7 @@
 *[English version: getting-started.md](getting-started.md)*
 
 > [!CAUTION]
-> **Prototyp, nicht produktiv.** Forschungs- und Demonstrationscode, ohne Gewährleistung und ohne Support.
+> **Prototyp, nicht produktiv.** Forschungs- und Demonstrationscode.
 > Nicht mit echten Studierendendaten einsetzen, ohne ihn selbst geprüft zu haben.
 
 ## Worum geht es
@@ -184,7 +184,7 @@ Lokal ohne API geht es mit `python main.py --local-file <statements.json> <dummy
 
 ## Stand und was getestet ist
 
-- **Prototyp, ohne Gewährleistung.** Nicht gehärtet, nicht unter Last getestet, nicht sicherheitsgeprüft.
+- **Prototyp.** Nicht gehärtet, nicht unter Last getestet, nicht sicherheitsgeprüft.
   Nicht mit echten Studierendendaten einsetzen, ohne den Code selbst zu prüfen.
 - **Weiterentwicklung erwünscht.** Ihr dürft das Repo forken und selbst weiterentwickeln (GPL v3 oder später).
 - **Getestet:**

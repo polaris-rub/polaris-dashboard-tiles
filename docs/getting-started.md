@@ -3,7 +3,7 @@
 *[Deutsche Fassung: einstieg.md](einstieg.md)*
 
 > [!CAUTION]
-> **Prototype, not production software.** Research and demonstration code, **as is, without warranty and without support**.
+> **Prototype, not production software.** Research and demonstration code.
 > Do not run it with real student data unless you have reviewed it yourself.
 
 ## What this is
@@ -184,7 +184,7 @@ Locally without the API you can use `python main.py --local-file <statements.jso
 
 ## Status and what was tested
 
-- **Prototype, without warranty.** Not hardened, not load-tested, not security-reviewed.
+- **Prototype.** Not hardened, not load-tested, not security-reviewed.
   Do not use it with real student data without reviewing the code yourself.
 - **Further development welcome.** You may fork the repository and continue on your own (GPL v3 or later).
 - **Tested:**
