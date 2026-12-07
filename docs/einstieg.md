@@ -3,7 +3,8 @@
 *[English version: getting-started.md](getting-started.md)*
 
 > [!CAUTION]
-> **Prototyp, nicht produktiv.** Forschungs- und Demonstrationscode.
+> **Prototyp, nicht produktiv.**  
+> Forschungs- und Demonstrationscode.
 > Nicht mit echten Studierendendaten einsetzen, ohne ihn selbst geprüft zu haben.
 
 ## Worum geht es

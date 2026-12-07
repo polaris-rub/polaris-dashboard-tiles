@@ -1,9 +1,11 @@
 # Polaris dashboard tiles and analytic engines
 
 > [!CAUTION]
-> **Prototype, not production software.** This is research and demonstration code.
+> **Prototype, not production software.**  
+> This is research and demonstration code.
 > Do not run it with real student data unless you have reviewed it yourself.
-> *Prototyp, nicht produktiv: Forschungs- und Demonstrationscode. Nicht mit echten Studierendendaten einsetzen, ohne ihn selbst geprüft zu haben.*
+> *Prototyp, nicht produktiv.*  
+> *Forschungs- und Demonstrationscode. Nicht mit echten Studierendendaten einsetzen, ohne ihn selbst geprüft zu haben.*
 
 Dashboard tiles (JavaScript) and analytic engines (Python) for learning analytics with Moodle and
 Polaris (Rights Engine), developed in the [KI:edu.nrw](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/) project at Ruhr-Universität Bochum as a prototype that other universities can look at, reuse and adapt.
