@@ -2,6 +2,7 @@
 
 *[Deutsche Fassung: einstieg.md](einstieg.md)*
 
+> [!CAUTION]
 > **Prototype, not production software.** Research and demonstration code, **as is, without warranty and without support**.
 > Do not run it with real student data unless you have reviewed it yourself.
 

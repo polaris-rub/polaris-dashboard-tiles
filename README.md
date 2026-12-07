@@ -1,5 +1,6 @@
 # Polaris dashboard tiles and analytic engines
 
+> [!CAUTION]
 > **Prototype, not production software.** This is research and demonstration code. It comes **as is, without warranty and without support**.
 > Do not run it with real student data unless you have reviewed it yourself.
 > *Prototyp, nicht produktiv: Forschungs- und Demonstrationscode, ohne Gewährleistung und ohne Support. Nicht mit echten Studierendendaten einsetzen, ohne ihn selbst geprüft zu haben.*
