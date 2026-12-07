@@ -40,7 +40,7 @@
 <script>
 // ===== HIER ANPASSEN =====
 var POLARIS_URL = 'https://polaris.example.de'; // 1. Adresse der POLARIS-API (ohne / am Ende)
-var TOKEN_URL   = 'token.php';                   // 2. Adresse auf EUREM Server, die ein Visualisierungs-Token liefert
+var TOKEN_URL   = 'token.php';                   // PHP: 'token.php', Python (token.py): 'token'; 2. Adresse auf EUREM Server, die ein Visualisierungs-Token liefert
 //                                                   Antwort: JSON {"token": "..."}
 //   Warum nicht direkt POLARIS_URL? Das Token wird bei POLARIS erzeugt, aber mit dem geheimen Provider-Token,
 //   der nie in den Browser darf. Euer Server ruft deshalb selbst auf (nur für angemeldete, berechtigte Nutzer):

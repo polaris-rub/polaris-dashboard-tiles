@@ -12,21 +12,21 @@ If you only want to show the tiles, use the example without a server. It needs n
 ## How it works
 
 ```
-Browser (index.html) ──1. "token for course 3?"──► token.php (your server)
+Browser (index.html) ──1. "token for course 3?"──► token.py / token.php (your server)
                                                       │ 2. asks Polaris with the secret provider token
 Browser ◄──3. {"token": "…"} (short-lived, one course)
 Browser ──4. fetches the numbers from Polaris with that token──► Polaris
 ```
 
 The **provider token** is the secret. It lives only on the server and never reaches the browser.
-That is why the page does not ask Polaris for the token itself, but asks `token.php`.
+That is why the page does not ask Polaris for the token itself, but asks `token.py` (or `token.php`, same job).
 
 ## What you need
 
 1. The **address of the Polaris API** (no trailing `/`). In Moodle it is the plugin setting `api_url`.
 2. The **provider token** (in Moodle: `auth_provider_token`). Never put it in a file in the repository.
 3. A **course number** for which the engine `moodle_demo_cohort_trend` has results. In Moodle it is in the address: `…/course/view.php?id=3`.
-4. **PHP** for `token.php`. With Docker you do not need to install it.
+4. **Python 3** for `token.py` (standard library only) or **PHP** for `token.php`. You need one of the two.
 
 ## Set up
 
@@ -40,7 +40,7 @@ cp -R tiles ~/polaris-tiles-test
 
 ```js
 var POLARIS_URL = 'https://polaris.example.org';   // your address
-var TOKEN_URL   = 'token.php';                     // leave as is
+var TOKEN_URL   = 'token';                         // with token.py. With token.php: 'token.php'
 ```
 
 **3. Credentials in a file outside the repository**, `~/polaris-token.env`, two lines, no quotes:
@@ -54,13 +54,21 @@ POLARIS_PROVIDER_TOKEN=your-provider-token-here
 chmod 600 ~/polaris-token.env
 ```
 
-**4. Start a server** (it must run PHP; `python3 -m http.server` only shows `token.php` as text):
+**4. Start the server.** With Python (recommended; `token.py` also serves the page and reads the file from step 3):
+
+```bash
+python3 ~/polaris-tiles-test/examples/minimal-dashboard-live/token.py ~/polaris-token.env
+```
+
+Or with PHP (then `TOKEN_URL = 'token.php'` in step 2):
 
 ```bash
 cd ~/polaris-tiles-test
 docker run --rm -p 8766:8766 -v "$PWD":/app:ro -w /app \
   --env-file ~/polaris-token.env php:8-cli php -S 0.0.0.0:8766
 ```
+
+A plain server such as `python3 -m http.server` is **not** enough, it runs neither `token.php` nor `token.py`.
 
 **5. Open the page** with your course number (add `&lang=en` for English):
 
@@ -77,17 +85,17 @@ Open the browser console with `F12`. The red message under the tile names status
 | What you see | Cause | What to do |
 | --- | --- | --- |
 | "Kurs-Nummer fehlt" (course number missing) | `?courseid=…` missing | Open the address with `?courseid=3` |
-| Status 404, or `<?php` shown on the page | Server does not run PHP, or wrong path | Step 4 with Docker or `php -S` |
-| Status 500 | Environment variables not set | Check `--env-file` |
+| Status 404, or `<?php` shown on the page | `TOKEN_URL` does not match the server, or the server does not run the script | `token` with `token.py`, `token.php` with PHP (steps 2 and 4) |
+| Status 500 | Credentials not set | Check the file from step 3 and pass it at start |
 | Status 502 | Polaris not reachable or wrong provider token | Check address and token; the message is in the server log |
 | Tile empty, no error | The engine has no results for this course | Try another course |
 | CORS error in the console | Polaris does not allow your page's address | Ask whoever runs Polaris to allow it |
 
 ## Security
 
-**`token.php` does not check who calls it.** Anyone who can reach it gets a token for any course.
-On your own computer that is fine. Do not put it on the internet like this.
-For real use, add a check at the marked place in `token.php`: is the person logged in, and may they see the course?
+**`token.py` and `token.php` do not check who calls them.** Anyone who can reach it gets a token for any course.
+On your own computer that is fine (`token.py` therefore listens only on `127.0.0.1`). Do not put it on the internet like this.
+For real use, add a check at the marked place (`check_access` in `token.py`, comment in `token.php`): is the person logged in, and may they see the course?
 
 ## Inside Moodle instead of `token.php`
 
