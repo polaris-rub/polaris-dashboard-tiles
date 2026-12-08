@@ -73,6 +73,30 @@ http://localhost:8766/examples/minimal-dashboard-live/index.html?courseid=3
 
 Du siehst die Kachel "Teilnahme im Semesterverlauf" mit einer Linie je Gruppe.
 
+## Eigene Engine verwenden
+
+Das Beispiel nutzt die Demo-Engine `moodle_demo_cohort_trend`.
+Liefert deine Polaris-Instanz den Kohorten-Trend unter einem anderen Engine-Namen, ändere den Namen an **zwei Stellen** (beide müssen derselbe Name sein):
+
+1. **`token.py`**, oben: `ENGINES = ['dein_engine_name']` (bei `token.php` die Zeile `$engines = [...]`). Damit stellt Polaris das Token für diese Engine aus.
+2. **`index.html`**, beim Tag `<polaris-cohort-trend>`: das Attribut `engine="dein_engine_name"` ergänzen. Damit sucht die Kachel im Ergebnis unter diesem Namen. Ohne das Attribut bleibt die Kachel leer ("Noch keine Daten für diesen Kurs").
+
+Die Engine muss ihr Ergebnis in diesem Format liefern, mit mindestens zwei Tagen:
+
+```json
+{"latest_result": {"daily": {"2026-11-02": {"aktiv": 63, "abfallend": 12, "inaktiv": 6}}}}
+```
+
+Heißen die Gruppen anders als `aktiv`, `abfallend` und `inaktiv`, gib sie der Kachel mit dem Attribut `cohorts` bekannt:
+
+```html
+<polaris-cohort-trend engine="dein_engine_name"
+    cohorts='[{"key":"gruppeA","color":"#a63391"},{"key":"gruppeB","color":"#ff793f"}]'>
+</polaris-cohort-trend>
+```
+
+Den Namen deiner Engine findest du in Moodle in den Plugin-Einstellungen (`teachers_analytics_engines` bzw. `students_analytics_engines`).
+
 ## Wenn es nicht klappt
 
 Öffne die Browser-Konsole mit `F12`. Der rote Hinweis unter der Kachel nennt Status und Adresse.
@@ -83,7 +107,7 @@ Du siehst die Kachel "Teilnahme im Semesterverlauf" mit einer Linie je Gruppe.
 | Status 404, oder `<?php` auf der Seite | `TOKEN_URL` passt nicht zum Server, oder der Server führt das Skript nicht aus | `token` mit `token.py`, `token.php` mit PHP (Schritt 2 und 4) |
 | Status 500 | Zugangsdaten nicht gesetzt | Datei aus Schritt 3 prüfen, beim Start angeben |
 | Status 502 | Polaris nicht erreichbar oder Provider-Token falsch | Adresse und Token prüfen, Meldung im Server-Log |
-| Kachel leer, kein Fehler | Die Engine hat für diesen Kurs keine Ergebnisse | anderen Kurs probieren |
+| Kachel leer, kein Fehler | Die Engine hat für diesen Kurs keine Ergebnisse, oder der Engine-Name stimmt nicht | anderen Kurs probieren, Engine-Namen prüfen (Abschnitt "Eigene Engine verwenden") |
 | CORS-Fehler in der Konsole | Polaris erlaubt die Adresse deiner Seite nicht | Polaris-Betreuung bitten, sie freizuschalten |
 
 ## Sicherheit

@@ -73,6 +73,30 @@ http://localhost:8766/examples/minimal-dashboard-live/index.html?courseid=3
 
 You see the tile "Participation over the semester" with one line per group.
 
+## Using your own engine
+
+The example uses the demo engine `moodle_demo_cohort_trend`.
+If your Polaris instance delivers the cohort trend under a different engine name, change the name in **two places** (both must be the same name):
+
+1. **`token.py`**, at the top: `ENGINES = ['your_engine_name']` (in `token.php` the line `$engines = [...]`). This makes Polaris issue the token for that engine.
+2. **`index.html`**, on the `<polaris-cohort-trend>` tag: add the attribute `engine="your_engine_name"`. This makes the tile look for the result under that name. Without the attribute the tile stays empty ("No data for this course yet").
+
+The engine must deliver its result in this format, with at least two days:
+
+```json
+{"latest_result": {"daily": {"2026-11-02": {"aktiv": 63, "abfallend": 12, "inaktiv": 6}}}}
+```
+
+If your groups are not called `aktiv`, `abfallend` and `inaktiv`, tell the tile with the attribute `cohorts`:
+
+```html
+<polaris-cohort-trend engine="your_engine_name"
+    cohorts='[{"key":"groupA","color":"#a63391"},{"key":"groupB","color":"#ff793f"}]'>
+</polaris-cohort-trend>
+```
+
+You find your engine name in Moodle in the plugin settings (`teachers_analytics_engines` or `students_analytics_engines`).
+
 ## If it does not work
 
 Open the browser console with `F12`. The red message under the tile names status and address.
@@ -83,7 +107,7 @@ Open the browser console with `F12`. The red message under the tile names status
 | Status 404, or `<?php` shown on the page | `TOKEN_URL` does not match the server, or the server does not run the script | `token` with `token.py`, `token.php` with PHP (steps 2 and 4) |
 | Status 500 | Credentials not set | Check the file from step 3 and pass it at start |
 | Status 502 | Polaris not reachable or wrong provider token | Check address and token; the message is in the server log |
-| Tile empty, no error | The engine has no results for this course | Try another course |
+| Tile empty, no error | The engine has no results for this course, or the engine name does not match | Try another course, check the engine name (section "Using your own engine") |
 | CORS error in the console | Polaris does not allow your page's address | Ask whoever runs Polaris to allow it |
 
 ## Security
